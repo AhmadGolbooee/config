@@ -62,6 +62,89 @@ dns:
 proxies:
   - name: "🇯🇵_1"
     type: vless
+    server: "158.101.151.157"
+    port: 443
+    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.microsoft.com"
+    reality-opts:
+      public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
+      short-id: "684c7531e599dec0"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_2"
+    type: vless
+    server: "se1.jp.fastline0927.com"
+    port: 443
+    uuid: "7858b795-6585-4b85-974b-2130209d16a8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.hhgaa.cc"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE"
+      short-id: "c5967a84c78d02d3"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_3"
+    type: vless
+    server: "192.238.162.41"
+    port: 443
+    uuid: "7858b795-6585-4b85-974b-2130209d16a8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.hhgaa.cc"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE"
+      short-id: "c5967a84c78d02d3"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_4"
+    type: vless
+    server: "37.221.76.116"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_5"
+    type: vless
+    server: "jp.075661.xyz"
+    port: 46935
+    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
+      short-id: "e582410c5e3ccd68"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_6"
+    type: vless
+    server: "154.36.152.216"
+    port: 443
+    uuid: "052ad41f-7cf5-4027-b14d-c90f89e46103"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "dv37ircK63KvcVZwv3XJiUXvOsiP-dEsZQ3gXDdPmRs"
+      short-id: "a3f7c2e1b9d4"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_7"
+    type: vless
     server: "31.76.91.98"
     port: 443
     uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
@@ -74,55 +157,7 @@ proxies:
       public-key: "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg"
       short-id: "bd6f67b6b2152b45"
     flow: "xtls-rprx-vision"
-  - name: "🇯🇵_2"
-    type: vless
-    server: "140.238.55.215"
-    port: 46935
-    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "yahoo.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
-      short-id: "e582410c5e3ccd68"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_3"
-    type: vless
-    server: "jp.075661.xyz"
-    port: 46935
-    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "yahoo.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
-      short-id: "e582410c5e3ccd68"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_4"
-    type: vless
-    server: "158.101.151.157"
-    port: 443
-    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.microsoft.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
-      short-id: "684c7531e599dec0"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_5"
-    type: vless
-    server: "168.110.21.56"
-    port: 18461
-    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
-    udp: true
-  - name: "🇯🇵_6"
+  - name: "🇯🇵_8"
     type: vless
     server: "46.250.250.149"
     port: 2053
@@ -135,6 +170,82 @@ proxies:
     reality-opts:
       public-key: "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE"
       short-id: "1ae3e2a180b2e0f8"
+  - name: "🇯🇵_9"
+    type: vless
+    server: "185.71.216.177"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_10"
+    type: vless
+    server: "37.221.76.117"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_11"
+    type: vless
+    server: "185.71.216.94"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_12"
+    type: vless
+    server: "185.71.216.95"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_13"
+    type: vless
+    server: "140.238.55.215"
+    port: 46935
+    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
+      short-id: "e582410c5e3ccd68"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_14"
+    type: vless
+    server: "168.110.21.56"
+    port: 18461
+    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
+    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -157,6 +268,14 @@ proxy-groups:
       - "🇯🇵_4"
       - "🇯🇵_5"
       - "🇯🇵_6"
+      - "🇯🇵_7"
+      - "🇯🇵_8"
+      - "🇯🇵_9"
+      - "🇯🇵_10"
+      - "🇯🇵_11"
+      - "🇯🇵_12"
+      - "🇯🇵_13"
+      - "🇯🇵_14"
 
 
   - name: "Load Balance"
@@ -171,6 +290,14 @@ proxy-groups:
       - "🇯🇵_4"
       - "🇯🇵_5"
       - "🇯🇵_6"
+      - "🇯🇵_7"
+      - "🇯🇵_8"
+      - "🇯🇵_9"
+      - "🇯🇵_10"
+      - "🇯🇵_11"
+      - "🇯🇵_12"
+      - "🇯🇵_13"
+      - "🇯🇵_14"
 
 rules:
   - MATCH,PROXY

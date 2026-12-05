@@ -62,101 +62,6 @@ dns:
 proxies:
   - name: "🇸🇬_1"
     type: vless
-    server: "206.206.78.36"
-    port: 443
-    uuid: "e3f0c894-0f76-4683-a751-6a93da8fd14d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ"
-      short-id: "133a3f10a1581047"
-    flow: "xtls-rprx-vision"
-  - name: "🇸🇬_2"
-    type: vless
-    server: "140.245.113.33"
-    port: 443
-    uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "learn.microsoft.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
-      short-id: "c940a3b6d60b8611"
-    flow: "xtls-rprx-vision"
-  - name: "🇸🇬_3"
-    type: vless
-    server: "144.172.85.49"
-    port: 443
-    uuid: "3efb8794-e226-4e87-a3df-0eddf5f5b17d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.detik.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8"
-      short-id: "c76239986946076a"
-    flow: "xtls-rprx-vision"
-  - name: "🇸🇬_4"
-    type: vless
-    server: "103.106.229.177"
-    port: 21004
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "4e0418d648f86141"
-  - name: "🇸🇬_5"
-    type: vless
-    server: "149.88.106.72"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇸🇬_6"
-    type: vless
-    server: "103.106.229.177"
-    port: 21001
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "a51c3ccb2320024a"
-  - name: "🇸🇬_7"
-    type: vless
-    server: "103.106.229.177"
-    port: 21002
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "d9a6b52e98121db2"
-  - name: "🇸🇬_8"
-    type: vless
     server: "5.34.177.164"
     port: 443
     uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
@@ -169,7 +74,111 @@ proxies:
       public-key: "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA"
       short-id: "b2efed6d157e7bb0"
     flow: "xtls-rprx-vision"
+  - name: "🇸🇬_2"
+    type: vless
+    server: "510.150333.xyz"
+    port: 21003
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "f3602a3a1cf928b7"
+  - name: "🇸🇬_3"
+    type: vless
+    server: "185.71.216.177"
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_4"
+    type: vless
+    server: "onhit.shalanax.com"
+    port: 17490
+    uuid: "51d16b84-aa13-4150-9763-b2f517b4d776"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+  - name: "🇸🇬_5"
+    type: vless
+    server: "140.245.113.33"
+    port: 443
+    uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "learn.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY"
+      short-id: "c940a3b6d60b8611"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_6"
+    type: vless
+    server: "510.150333.xyz"
+    port: 21002
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "d9a6b52e98121db2"
+  - name: "🇸🇬_7"
+    type: vless
+    server: "103.106.229.177"
+    port: 21004
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "4e0418d648f86141"
+  - name: "🇸🇬_8"
+    type: vless
+    server: "146.235.18.14"
+    port: 47776
+    uuid: "7d4a8e01-a063-4745-a791-e24233a14a5d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
+      short-id: "d819a4be9016"
+    flow: "xtls-rprx-vision"
   - name: "🇸🇬_9"
+    type: vless
+    server: "103.106.229.177"
+    port: 21003
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "f3602a3a1cf928b7"
+  - name: "🇸🇬_10"
     type: vless
     server: "134.185.81.5"
     port: 47881
@@ -183,10 +192,65 @@ proxies:
       public-key: "6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4"
       short-id: "38d72071"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇬_10"
+  - name: "🇸🇬_11"
+    type: vless
+    server: "194.233.67.103"
+    port: 2053
+    uuid: "100cfbe2-afd5-40cf-84df-063b010ee759"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI"
+      short-id: "07a66150eac3db28"
+  - name: "🇸🇬_12"
+    type: vless
+    server: "206.206.78.36"
+    port: 443
+    uuid: "e3f0c894-0f76-4683-a751-6a93da8fd14d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ"
+      short-id: "133a3f10a1581047"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_13"
+    type: vless
+    server: "13.143.137.15"
+    port: 31004
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "919c2e654b58.j.cloudfront.hls.ttvnw.net"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs"
+      short-id: "c5e4c2396145e553"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_14"
+    type: vless
+    server: "185.71.216.95"
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_15"
     type: vless
     server: "103.106.229.177"
-    port: 21003
+    port: 21002
     uuid: "67952583-8572-42e1-943d-0602794f885b"
     udp: true
     tls: true
@@ -195,8 +259,21 @@ proxies:
     client-fingerprint: "chrome"
     reality-opts:
       public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "f3602a3a1cf928b7"
-  - name: "🇸🇬_11"
+      short-id: "d9a6b52e98121db2"
+  - name: "🇸🇬_16"
+    type: vless
+    server: "47.84.226.221"
+    port: 443
+    uuid: "49b91402-f8e3-4390-9d7b-b7eddc2684a4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.samsung.com"
+    reality-opts:
+      public-key: "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo"
+      short-id: "e1c483f9d4437d42"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_17"
     type: vless
     server: "510.150333.xyz"
     port: 21004
@@ -205,23 +282,25 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
       short-id: "4e0418d648f86141"
-  - name: "🇸🇬_12"
+  - name: "🇸🇬_18"
     type: vless
-    server: "510.150333.xyz"
-    port: 21002
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    server: "sg.075661.xyz"
+    port: 47776
+    uuid: "7d4a8e01-a063-4745-a791-e24233a14a5d"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
+    servername: "yahoo.com"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "d9a6b52e98121db2"
-  - name: "🇸🇬_13"
+      public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
+      short-id: "d819a4be9016"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_19"
     type: vless
     server: "45.32.126.249"
     port: 443
@@ -235,34 +314,49 @@ proxies:
       public-key: "4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk"
       short-id: "aac3e885ab704d81"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇬_14"
+  - name: "🇸🇬_20"
     type: vless
-    server: "146.235.18.14"
-    port: 47776
-    uuid: "7d4a8e01-a063-4745-a791-e24233a14a5d"
+    server: "147.93.173.45"
+    port: 10444
+    uuid: "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "yahoo.com"
-    client-fingerprint: "random"
+    servername: "video.yandex.ru"
+    client-fingerprint: "safari"
     reality-opts:
-      public-key: "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM"
-      short-id: "d819a4be9016"
+      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
+      short-id: "8debcf36f1cc69ff"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇬_15"
+  - name: "🇸🇬_21"
     type: vless
-    server: "194.233.67.103"
-    port: 2053
-    uuid: "100cfbe2-afd5-40cf-84df-063b010ee759"
+    server: "084g2coae.sg-node.552213.xyz"
+    port: 20000
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.apple.com"
+    servername: "drive.a1call.me"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "un_9X4oh5ODWIcXl_jiuUaox4XOJE7oZpSPWGb46tRI"
-      short-id: "07a66150eac3db28"
-  - name: "🇸🇬_16"
+      public-key: "msxFgfHEJh5Mc9qYmESPNONYYuq4EAnN1unq_EXFCnU"
+      short-id: "c048bef5"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_22"
+    type: vless
+    server: "149.88.106.72"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_23"
     type: vless
     server: "510.150333.xyz"
     port: 21001
@@ -275,24 +369,38 @@ proxies:
     reality-opts:
       public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
       short-id: "a51c3ccb2320024a"
-  - name: "🇸🇬_17"
+  - name: "🇸🇬_24"
     type: vless
-    server: "47.84.226.221"
+    server: "144.172.85.49"
     port: 443
-    uuid: "49b91402-f8e3-4390-9d7b-b7eddc2684a4"
+    uuid: "3efb8794-e226-4e87-a3df-0eddf5f5b17d"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.samsung.com"
-    client-fingerprint: "random"
+    servername: "www.detik.com"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo"
-      short-id: "e1c483f9d4437d42"
+      public-key: "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8"
+      short-id: "c76239986946076a"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇬_18"
+  - name: "🇸🇬_25"
     type: vless
-    server: "510.150333.xyz"
-    port: 21003
+    server: "185.71.216.94"
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬_26"
+    type: vless
+    server: "103.106.229.177"
+    port: 21001
     uuid: "67952583-8572-42e1-943d-0602794f885b"
     udp: true
     tls: true
@@ -301,7 +409,7 @@ proxies:
     client-fingerprint: "chrome"
     reality-opts:
       public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
-      short-id: "f3602a3a1cf928b7"
+      short-id: "a51c3ccb2320024a"
 
 proxy-groups:
   - name: "PROXY"
@@ -336,6 +444,14 @@ proxy-groups:
       - "🇸🇬_16"
       - "🇸🇬_17"
       - "🇸🇬_18"
+      - "🇸🇬_19"
+      - "🇸🇬_20"
+      - "🇸🇬_21"
+      - "🇸🇬_22"
+      - "🇸🇬_23"
+      - "🇸🇬_24"
+      - "🇸🇬_25"
+      - "🇸🇬_26"
 
 
   - name: "Load Balance"
@@ -362,6 +478,14 @@ proxy-groups:
       - "🇸🇬_16"
       - "🇸🇬_17"
       - "🇸🇬_18"
+      - "🇸🇬_19"
+      - "🇸🇬_20"
+      - "🇸🇬_21"
+      - "🇸🇬_22"
+      - "🇸🇬_23"
+      - "🇸🇬_24"
+      - "🇸🇬_25"
+      - "🇸🇬_26"
 
 rules:
   - MATCH,PROXY

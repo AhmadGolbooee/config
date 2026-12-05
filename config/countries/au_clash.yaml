@@ -62,6 +62,16 @@ dns:
 proxies:
   - name: "🇦🇺_1"
     type: vless
+    server: "82.117.225.12"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
+    client-fingerprint: "chrome"
+  - name: "🇦🇺_2"
+    type: vless
     server: "46.250.240.80"
     port: 2053
     uuid: "f7fa5a16-1279-46ba-ac18-001b41884080"
@@ -69,7 +79,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "www.cloudflare.com"
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE"
       short-id: "3611e663b53177f2"
@@ -90,6 +100,7 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇦🇺_1"
+      - "🇦🇺_2"
 
 
   - name: "Load Balance"
@@ -99,6 +110,7 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇦🇺_1"
+      - "🇦🇺_2"
 
 rules:
   - MATCH,PROXY

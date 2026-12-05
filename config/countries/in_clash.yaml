@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇮🇳_1"
     type: vless
-    server: "in.smrtai.top"
+    server: "178.212.35.198"
     port: 443
     uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     udp: true
@@ -75,16 +75,30 @@ proxies:
       short-id: "6bdc8320"
   - name: "🇮🇳_2"
     type: vless
-    server: "178.212.35.198"
+    server: "in.smrtai.top"
     port: 443
     uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
+  - name: "🇮🇳_3"
+    type: vless
+    server: "194.61.31.126"
+    port: 2053
+    uuid: "5417d0d9-ba23-42a1-9425-bba5567a85e3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI"
+      short-id: "83877c9bc8b1934e"
 
 proxy-groups:
   - name: "PROXY"
@@ -103,6 +117,7 @@ proxy-groups:
     proxies:
       - "🇮🇳_1"
       - "🇮🇳_2"
+      - "🇮🇳_3"
 
 
   - name: "Load Balance"
@@ -113,6 +128,7 @@ proxy-groups:
     proxies:
       - "🇮🇳_1"
       - "🇮🇳_2"
+      - "🇮🇳_3"
 
 rules:
   - MATCH,PROXY

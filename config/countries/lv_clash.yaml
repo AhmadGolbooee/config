@@ -62,32 +62,18 @@ dns:
 proxies:
   - name: "🇱🇻_1"
     type: vless
-    server: "185.230.136.79"
-    port: 49895
-    uuid: "b2770e22-06dd-49e0-bc94-b993de8673cf"
+    server: "latvia-1.shared-download.vip"
+    port: 443
+    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "nvplm.stg.nvidia.com"
-    client-fingerprint: "chrome"
+    servername: "latvia-1.shared-download.vip"
     reality-opts:
-      public-key: "WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI"
-      short-id: "3b"
-  - name: "🇱🇻_2"
-    type: vless
-    server: "92.118.148.199"
-    port: 8443
-    uuid: "c8c79939-ab35-423a-b13e-fe0831e9dc21"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "lv1.surfcomfort.xyz"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "3jFPxbX350O9sRnfhLINy08EuuItISyuQ1homVcjVEI"
-      short-id: "7e5cdc11bff99d0f"
+      public-key: "bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ"
+      short-id: "6ba85179e30d4fc2"
     flow: "xtls-rprx-vision"
-  - name: "🇱🇻_3"
+  - name: "🇱🇻_2"
     type: vless
     server: "45.38.143.210"
     port: 30584
@@ -99,9 +85,22 @@ proxies:
     reality-opts:
       public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
       short-id: "67ece882d65d0f1a"
+  - name: "🇱🇻_3"
+    type: vless
+    server: "93.77.191.33"
+    port: 8551
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.nvidia.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A"
+      short-id: "b584f888"
   - name: "🇱🇻_4"
     type: vless
-    server: "latvia-1.shared-download.vip"
+    server: "150.241.75.79"
     port: 443
     uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
     udp: true
@@ -114,6 +113,19 @@ proxies:
       short-id: "6ba85179e30d4fc2"
     flow: "xtls-rprx-vision"
   - name: "🇱🇻_5"
+    type: vless
+    server: "185.230.136.79"
+    port: 49895
+    uuid: "b2770e22-06dd-49e0-bc94-b993de8673cf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "nvplm.stg.nvidia.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI"
+      short-id: "3b"
+  - name: "🇱🇻_6"
     type: vless
     server: "195.123.213.28"
     port: 443
@@ -148,6 +160,7 @@ proxy-groups:
       - "🇱🇻_3"
       - "🇱🇻_4"
       - "🇱🇻_5"
+      - "🇱🇻_6"
 
 
   - name: "Load Balance"
@@ -161,6 +174,7 @@ proxy-groups:
       - "🇱🇻_3"
       - "🇱🇻_4"
       - "🇱🇻_5"
+      - "🇱🇻_6"
 
 rules:
   - MATCH,PROXY

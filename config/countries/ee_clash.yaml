@@ -74,18 +74,20 @@ proxies:
       short-id: "8bb8b79f1b956c75"
   - name: "🇪🇪_2"
     type: vless
-    server: "94.159.98.82"
-    port: 2053
-    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    server: "ea3933t.fi1.h1clayd.click"
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "94.159.98.82"
+    servername: "ea3933t.fi1.h1clayd.click"
     client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
   - name: "🇪🇪_3"
     type: vless
-    server: "ea3933t.fi1.h1clayd.click"
+    server: "13.141.36.164"
     port: 443
     uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     udp: true
@@ -98,17 +100,14 @@ proxies:
       short-id: "8bb8b79f1b956c75"
   - name: "🇪🇪_4"
     type: vless
-    server: "89.208.210.17"
-    port: 2104
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    server: "94.159.98.82"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "419ec9.relay-edge.net"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
+    servername: "94.159.98.82"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
 
 proxy-groups:

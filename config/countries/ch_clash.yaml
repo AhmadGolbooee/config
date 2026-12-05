@@ -62,6 +62,52 @@ dns:
 proxies:
   - name: "🇨🇭_1"
     type: vless
+    server: "fcbda2g.ch1.h1clayd.click"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fcbda2g.ch1.h1clayd.click"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk"
+      short-id: "382b3627f689eb99"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "e5095a920705"
+  - name: "🇨🇭_2"
+    type: vless
+    server: "186.190.215.47"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇭_3"
+    type: vless
+    server: "1c.hlclub.tech"
+    port: 27020
+    uuid: "d199d953-be71-4e19-807b-7df54286733f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "1c.hlclub.tech"
+    client-fingerprint: "ios"
+    reality-opts:
+      public-key: "XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA"
+      short-id: "555ac69b22424282"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "grpc-tunnel"
+  - name: "🇨🇭_4"
+    type: vless
     server: "134.195.199.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -69,25 +115,41 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇨🇭_2"
+  - name: "🇨🇭_5"
     type: vless
-    server: "208.69.78.217"
-    port: 2053
-    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
+    server: "4b7159t.ch3.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "ios"
+    servername: "4b7159t.ch3.nodegate.club"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU"
-      short-id: "e5bf7369f94cab43"
-  - name: "🇨🇭_3"
+      public-key: "KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4"
+      short-id: "2c2219a4915ce0b8"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇭_6"
+    type: vless
+    server: "6484e3g.ch3.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6484e3g.ch3.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI"
+      short-id: "f385d1e19e771e35"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "fbc9077ac9ef"
+  - name: "🇨🇭_7"
     type: vless
     server: "132.243.167.204"
     port: 8443
@@ -103,35 +165,36 @@ proxies:
     network: grpc
     grpc-opts:
       grpc-service-name: "api"
-  - name: "🇨🇭_4"
+  - name: "🇨🇭_8"
     type: vless
-    server: "23.166.88.229"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "db66aft.ch1.h1clayd.click"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "ios"
+    servername: "db66aft.ch1.h1clayd.click"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇭_5"
+      public-key: "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY"
+      short-id: "8e80a263986b5eac"
+  - name: "🇨🇭_9"
     type: vless
-    server: "186.190.215.47"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "362c1eg.se1.h1clayd.click"
+    port: 443
+    uuid: "c82031be-e90f-4b15-ab4f-7ccef236d3ca"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    servername: "362c1eg.se1.h1clayd.click"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇭_6"
+      public-key: "BLhS7fE4Yh6kAADw7yRIn2PzKun-JDagJHJNOePYRSY"
+      short-id: "bee802ae4ab66496"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇨🇭_10"
     type: vless
     server: "45.90.59.15"
     port: 443
@@ -145,19 +208,46 @@ proxies:
       public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
       short-id: "19253fae84102271"
     flow: "xtls-rprx-vision"
-  - name: "🇨🇭_7"
+  - name: "🇨🇭_11"
     type: vless
-    server: "4b7159t.ch3.nodegate.club"
-    port: 443
-    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    server: "208.69.78.217"
+    port: 2053
+    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "4b7159t.ch3.nodegate.club"
-    client-fingerprint: "firefox"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4"
-      short-id: "2c2219a4915ce0b8"
+      public-key: "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU"
+      short-id: "e5bf7369f94cab43"
+  - name: "🇨🇭_12"
+    type: vless
+    server: "23.166.88.229"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇭_13"
+    type: vless
+    server: "186.190.215.12"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -182,6 +272,12 @@ proxy-groups:
       - "🇨🇭_5"
       - "🇨🇭_6"
       - "🇨🇭_7"
+      - "🇨🇭_8"
+      - "🇨🇭_9"
+      - "🇨🇭_10"
+      - "🇨🇭_11"
+      - "🇨🇭_12"
+      - "🇨🇭_13"
 
 
   - name: "Load Balance"
@@ -197,6 +293,12 @@ proxy-groups:
       - "🇨🇭_5"
       - "🇨🇭_6"
       - "🇨🇭_7"
+      - "🇨🇭_8"
+      - "🇨🇭_9"
+      - "🇨🇭_10"
+      - "🇨🇭_11"
+      - "🇨🇭_12"
+      - "🇨🇭_13"
 
 rules:
   - MATCH,PROXY

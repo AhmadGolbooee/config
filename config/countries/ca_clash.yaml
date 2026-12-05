@@ -62,55 +62,19 @@ dns:
 proxies:
   - name: "🇨🇦_1"
     type: vless
-    server: "84.23.52.53"
-    port: 2109
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    server: "37.221.76.116"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "59e3e5.relay-edge.net"
-    client-fingerprint: "qq"
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
     flow: "xtls-rprx-vision"
   - name: "🇨🇦_2"
-    type: vless
-    server: "66.163.113.9"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "kuruish.org"
-  - name: "🇨🇦_3"
-    type: vless
-    server: "179.255.176.26"
-    port: 20129
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "betmenvpn.store"
-    client-fingerprint: "edge"
-    reality-opts:
-      public-key: "UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8"
-      short-id: "0c68c075fb4afb06"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇦_4"
-    type: vless
-    server: "66.70.179.198"
-    port: 2053
-    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.google.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
-      short-id: "d9706edfd06bbdd1"
-  - name: "🇨🇦_5"
     type: vless
     server: "66.163.113.197"
     port: 443
@@ -119,7 +83,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "kuruish.org"
-  - name: "🇨🇦_6"
+  - name: "🇨🇦_3"
     type: vless
     server: "209.200.246.148"
     port: 443
@@ -132,6 +96,70 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_4"
+    type: vless
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.google.com"
+    reality-opts:
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
+  - name: "🇨🇦_5"
+    type: vless
+    server: "185.71.216.94"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_6"
+    type: vless
+    server: "66.163.113.9"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
+    client-fingerprint: "chrome"
+  - name: "🇨🇦_7"
+    type: vless
+    server: "185.71.216.177"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_8"
+    type: vless
+    server: "185.71.216.95"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -155,6 +183,8 @@ proxy-groups:
       - "🇨🇦_4"
       - "🇨🇦_5"
       - "🇨🇦_6"
+      - "🇨🇦_7"
+      - "🇨🇦_8"
 
 
   - name: "Load Balance"
@@ -169,6 +199,8 @@ proxy-groups:
       - "🇨🇦_4"
       - "🇨🇦_5"
       - "🇨🇦_6"
+      - "🇨🇦_7"
+      - "🇨🇦_8"
 
 rules:
   - MATCH,PROXY
