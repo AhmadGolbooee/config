@@ -1,0 +1,322 @@
+name: "Standard"
+mixed-port: 7890
+socks-port: 7891
+port: 7892
+allow-lan: true
+bind-address: '*'
+mode: global
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+external-ui: ui
+secret: ""
+unified-delay: true
+tcp-concurrent: true
+global-client-fingerprint: chrome
+find-process-mode: strict
+keep-alive-interval: 15
+
+fragment:
+  enable: true
+  size: "5-40"
+  sleep: "1-2"
+
+ttl: 5
+
+profile:
+  store-selected: true
+  store-fake-ip: false
+
+dns:
+  enable: true
+  ipv6: false
+  listen: 0.0.0.0:5353
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - '*.local'
+    - '*.lan'
+    - '*.localhost'
+    - '+.stun.*.*'
+    - '+.stun.*.*.*'
+    - 'time.*'
+    - 'time.*.com'
+    - 'connectivitycheck.gstatic.com'
+    - 'detectportal.firefox.com'
+    - 'captive.apple.com'
+    - 'www.msftncsi.com'
+    - 'cp.cloudflare.com'
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 1.0.0.1
+    - 8.8.8.8
+    - 8.8.4.4
+    - 9.9.9.9
+    - 149.112.112.112
+    - 208.67.222.222
+    - 208.67.220.220
+
+proxies:
+  - name: "🇫🇷_1"
+    type: vless
+    server: "167.17.64.42"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_2"
+    type: vless
+    server: "77.239.124.122"
+    port: 8443
+    uuid: "f2af602e-d3e5-4dfe-9821-f779cb704130"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.samsung.com"
+    reality-opts:
+      public-key: "ziF0djglBZ6RzGPBHgbujVSpR8KHm2KtDW04cU9qwlU"
+      short-id: "2068ff83d754dc49"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_3"
+    type: vless
+    server: "167.17.64.176"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_4"
+    type: vless
+    server: "172.99.189.133"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_5"
+    type: vless
+    server: "nl-ams-ovh-03.kolhoz.fuck-rkn.xyz"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_6"
+    type: vless
+    server: "145.223.68.58"
+    port: 443
+    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
+      short-id: "a44ff7d2e80213c2"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_7"
+    type: vless
+    server: "31.57.108.24"
+    port: 1001
+    uuid: "7e5e965f-8268-4ec2-87a6-4387152e11c3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "app.stiga.com"
+    reality-opts:
+      public-key: "HJyqV1zGKZdejNpPvIy_3C3fB7OcVbynjk76p6tuNwg"
+      short-id: "e7f0663d899bb67f"
+  - name: "🇫🇷_8"
+    type: vless
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fuck.rkn"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_9"
+    type: vless
+    server: "185.71.216.177"
+    port: 2092
+    uuid: "ca21222b-caf1-4418-b404-345ea713daa4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI"
+      short-id: "716b7eba38125f3a"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_10"
+    type: vless
+    server: "212.16.92.154"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_11"
+    type: vless
+    server: "51.77.217.70"
+    port: 2053
+    uuid: "d4ff3428-d624-4ce6-837a-713b14d3841d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA"
+      short-id: "a20cbc598110b179"
+  - name: "🇫🇷_12"
+    type: vless
+    server: "161.97.160.224"
+    port: 443
+    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "passport.yandex.ru"
+    reality-opts:
+      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
+      short-id: "e6"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_13"
+    type: vless
+    server: "fr3.starmy.store"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fr3.starmy.store"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0"
+      short-id: "ee91aef543760cea"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷_14"
+    type: vless
+    server: "104.253.134.201"
+    port: 8880
+    uuid: "d97fa448-3c3c-4da5-b9e5-8f62f35f68a0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.speedtest.net"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JJ4PdzAFgeGhAC86np9VY1XzuyfDveJO4l3Ioic7plg"
+      short-id: "28d73c90"
+  - name: "🇫🇷_15"
+    type: vless
+    server: "179.255.176.26"
+    port: 20113
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "betmenvpn.store"
+    reality-opts:
+      public-key: "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY"
+      short-id: "fcfff30694e4a94b"
+    flow: "xtls-rprx-vision"
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Auto"
+      - "Load Balance"
+
+      
+  - name: "Auto"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 30
+    lazy: true
+    proxies:
+      - "🇫🇷_1"
+      - "🇫🇷_2"
+      - "🇫🇷_3"
+      - "🇫🇷_4"
+      - "🇫🇷_5"
+      - "🇫🇷_6"
+      - "🇫🇷_7"
+      - "🇫🇷_8"
+      - "🇫🇷_9"
+      - "🇫🇷_10"
+      - "🇫🇷_11"
+      - "🇫🇷_12"
+      - "🇫🇷_13"
+      - "🇫🇷_14"
+      - "🇫🇷_15"
+
+
+  - name: "Load Balance"
+    type: load-balance
+    strategy: round-robin
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - "🇫🇷_1"
+      - "🇫🇷_2"
+      - "🇫🇷_3"
+      - "🇫🇷_4"
+      - "🇫🇷_5"
+      - "🇫🇷_6"
+      - "🇫🇷_7"
+      - "🇫🇷_8"
+      - "🇫🇷_9"
+      - "🇫🇷_10"
+      - "🇫🇷_11"
+      - "🇫🇷_12"
+      - "🇫🇷_13"
+      - "🇫🇷_14"
+      - "🇫🇷_15"
+
+rules:
+  - MATCH,PROXY

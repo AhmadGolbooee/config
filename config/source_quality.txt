@@ -1,0 +1,46 @@
+# Source quality report
+# healthy  — configs from this source this run validated (fully, not just TCP)
+# total    — distinct configs this source served
+# rate     — healthy / total
+# live     — passed at least the TCP ping (the validator's cheaper check)
+# exclusive— configs served only by this source, so dropping it would lose them
+#
+# A config served by several sources is matched by identity (proto, host, port,
+# credentials), so names, query order and encoding do not affect the result.
+#
+# 26 sources, 4 failed to fetch
+
+# ── Top 26 ──
+# healthy  rate    live  exclusive  source
+ 225/316    71.20%   316        28  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
+   9/13     69.23%    13         0  https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/cloudflare-base64.txt
+  59/87     67.82%    87         0  https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt
+ 143/214    66.82%   210        18  https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate
+   2/3      66.67%     3         0  https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+  14/22     63.64%    21         0  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt
+   5/8      62.50%     8         0  https://raw.githubusercontent.com/HnCgs/HomayounConfigs/refs/heads/main/configs.txt
+  35/57     61.40%    57         3  https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt
+  11/20     55.00%    19         0  https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
+   7/14     50.00%    14         0  https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt
+   5/10     50.00%    10         0  https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt
+  16/36     44.44%    36        13  https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt
+ 145/364    39.84%   354       133  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
+  38/105    36.19%    97         5  https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+  11/37     29.73%    34        30  https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/speed_tested.txt
+  42/143    29.37%   134         7  https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
+   3/12     25.00%    10         0  https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
+  16/131    12.21%    78         4  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt
+   2/30      6.67%    10         0  https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
+ 178/3028    5.88%  1749        55  https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt
+ 183/3235    5.66%  1823       253  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
+   2/67      2.99%    37        48  https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat
+   5/177     2.82%    93         0  https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html
+   5/233     2.15%   228       123  https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix
+ 181/19887   0.91% 19864     18731  https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless
+   0/6       0.00%     2         6  https://raw.githubusercontent.com/prominbro/sub/refs/heads/main/212.txt
+
+# ── Failed to fetch ──
+https://github.com/Delta-Kronecker/V2ray-Config/raw/refs/heads/main/config/all_configs.txt
+https://openproxylist.com/v2ray/rawlist/text
+https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_Sub.txt
+https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha-All-Type.txt

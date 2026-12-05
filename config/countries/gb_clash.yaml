@@ -1,0 +1,217 @@
+name: "Standard"
+mixed-port: 7890
+socks-port: 7891
+port: 7892
+allow-lan: true
+bind-address: '*'
+mode: global
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+external-ui: ui
+secret: ""
+unified-delay: true
+tcp-concurrent: true
+global-client-fingerprint: chrome
+find-process-mode: strict
+keep-alive-interval: 15
+
+fragment:
+  enable: true
+  size: "5-40"
+  sleep: "1-2"
+
+ttl: 5
+
+profile:
+  store-selected: true
+  store-fake-ip: false
+
+dns:
+  enable: true
+  ipv6: false
+  listen: 0.0.0.0:5353
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - '*.local'
+    - '*.lan'
+    - '*.localhost'
+    - '+.stun.*.*'
+    - '+.stun.*.*.*'
+    - 'time.*'
+    - 'time.*.com'
+    - 'connectivitycheck.gstatic.com'
+    - 'detectportal.firefox.com'
+    - 'captive.apple.com'
+    - 'www.msftncsi.com'
+    - 'cp.cloudflare.com'
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 1.0.0.1
+    - 8.8.8.8
+    - 8.8.4.4
+    - 9.9.9.9
+    - 149.112.112.112
+    - 208.67.222.222
+    - 208.67.220.220
+
+proxies:
+  - name: "🇬🇧_1"
+    type: vless
+    server: "136.176.68.34"
+    port: 443
+    uuid: "dbf3f074-3b18-43f3-b82a-debd8c879c69"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo"
+      short-id: "a6040129ad7f4b74"
+    flow: "xtls-rprx-vision"
+  - name: "🇬🇧_2"
+    type: vless
+    server: "178.107.54.36"
+    port: 443
+    uuid: "bb91dcce-035d-4759-b2d5-bd5bd63a283c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "api.guidalence.org"
+    reality-opts:
+      public-key: "oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ"
+      short-id: "be15ef12ff45"
+    flow: "xtls-rprx-vision"
+  - name: "🇬🇧_3"
+    type: vless
+    server: "94.228.169.99"
+    port: 443
+    uuid: "0e9f8f09-0750-4d49-ad76-715d8efc6682"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng"
+      short-id: "70e62276c8cbe1e4"
+    flow: "xtls-rprx-vision"
+  - name: "🇬🇧_4"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    udp: true
+  - name: "🇬🇧_5"
+    type: vless
+    server: "51.38.71.147"
+    port: 8443
+    uuid: "c08f0056-7a6d-4931-813b-aaa3cdd00aed"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "node-uk.connectsuite.org"
+    client-fingerprint: "firefox"
+  - name: "🇬🇧_6"
+    type: vless
+    server: "51.89.194.151"
+    port: 2053
+    uuid: "7a321450-69a3-4fe5-b347-ad2169e5d284"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA"
+      short-id: "c36042c276917a43"
+  - name: "🇬🇧_7"
+    type: vless
+    server: "217.154.38.127"
+    port: 443
+    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
+      short-id: "4a1fc9b79d8314d4"
+    flow: "xtls-rprx-vision"
+  - name: "🇬🇧_8"
+    type: vless
+    server: "104.164.82.74"
+    port: 443
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "mother-earth.fyi"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇬🇧_9"
+    type: vless
+    server: "94.183.234.245"
+    port: 443
+    uuid: "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.bing.com"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc"
+      short-id: "7f1e29593aa94ad1"
+    flow: "xtls-rprx-vision"
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Auto"
+      - "Load Balance"
+
+      
+  - name: "Auto"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 30
+    lazy: true
+    proxies:
+      - "🇬🇧_1"
+      - "🇬🇧_2"
+      - "🇬🇧_3"
+      - "🇬🇧_4"
+      - "🇬🇧_5"
+      - "🇬🇧_6"
+      - "🇬🇧_7"
+      - "🇬🇧_8"
+      - "🇬🇧_9"
+
+
+  - name: "Load Balance"
+    type: load-balance
+    strategy: round-robin
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - "🇬🇧_1"
+      - "🇬🇧_2"
+      - "🇬🇧_3"
+      - "🇬🇧_4"
+      - "🇬🇧_5"
+      - "🇬🇧_6"
+      - "🇬🇧_7"
+      - "🇬🇧_8"
+      - "🇬🇧_9"
+
+rules:
+  - MATCH,PROXY

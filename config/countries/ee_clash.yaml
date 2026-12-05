@@ -1,0 +1,147 @@
+name: "Standard"
+mixed-port: 7890
+socks-port: 7891
+port: 7892
+allow-lan: true
+bind-address: '*'
+mode: global
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+external-ui: ui
+secret: ""
+unified-delay: true
+tcp-concurrent: true
+global-client-fingerprint: chrome
+find-process-mode: strict
+keep-alive-interval: 15
+
+fragment:
+  enable: true
+  size: "5-40"
+  sleep: "1-2"
+
+ttl: 5
+
+profile:
+  store-selected: true
+  store-fake-ip: false
+
+dns:
+  enable: true
+  ipv6: false
+  listen: 0.0.0.0:5353
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - '*.local'
+    - '*.lan'
+    - '*.localhost'
+    - '+.stun.*.*'
+    - '+.stun.*.*.*'
+    - 'time.*'
+    - 'time.*.com'
+    - 'connectivitycheck.gstatic.com'
+    - 'detectportal.firefox.com'
+    - 'captive.apple.com'
+    - 'www.msftncsi.com'
+    - 'cp.cloudflare.com'
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 1.0.0.1
+    - 8.8.8.8
+    - 8.8.4.4
+    - 9.9.9.9
+    - 149.112.112.112
+    - 208.67.222.222
+    - 208.67.220.220
+
+proxies:
+  - name: "🇪🇪_1"
+    type: vless
+    server: "193.3.189.14"
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ea3933t.fi1.h1clayd.click"
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
+  - name: "🇪🇪_2"
+    type: vless
+    server: "94.159.98.82"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "94.159.98.82"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "🇪🇪_3"
+    type: vless
+    server: "ea3933t.fi1.h1clayd.click"
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ea3933t.fi1.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
+  - name: "🇪🇪_4"
+    type: vless
+    server: "89.208.210.17"
+    port: 2104
+    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "419ec9.relay-edge.net"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
+      short-id: "11f303a9ff001d7c"
+    flow: "xtls-rprx-vision"
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Auto"
+      - "Load Balance"
+
+      
+  - name: "Auto"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 30
+    lazy: true
+    proxies:
+      - "🇪🇪_1"
+      - "🇪🇪_2"
+      - "🇪🇪_3"
+      - "🇪🇪_4"
+
+
+  - name: "Load Balance"
+    type: load-balance
+    strategy: round-robin
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - "🇪🇪_1"
+      - "🇪🇪_2"
+      - "🇪🇪_3"
+      - "🇪🇪_4"
+
+rules:
+  - MATCH,PROXY
