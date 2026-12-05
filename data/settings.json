@@ -2,7 +2,7 @@
   "validation": {
 
     "clean_failed_subs": false,
-    "num_workers": 3000,
+    "num_workers": 1000,
     "global_timeout_sec": 20000,
     "xray_start_timeout_ms": 8000,
     "xray_start_interval_ms": 1200,
@@ -12,8 +12,8 @@
     "http_dial_timeout_ms": 14000,
     "http_response_timeout_ms": 14000,
 
-    "max_retries": 0,
-    "validation_retries": 0,
+    "max_retries": 1,
+    "validation_retries": 1,
 
     "base_port": 10000,
 
@@ -27,8 +27,8 @@
 
     "tcp_ping_timeout_ms": 4000,
     "tcp_ping_retries": 3,
-    "tcp_ping_workers": 3000,
-    "tcp_ping_batch_size": 3000,
+    "tcp_ping_workers": 1000,
+    "tcp_ping_batch_size": 1000,
     "tcp_ping_batch_rest_ms": 300,
     
     "test_urls": [
