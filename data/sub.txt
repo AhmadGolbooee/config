@@ -26,7 +26,6 @@ https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs
 https://github.com/kort0881/vpn-vless-configs-russia/raw/refs/heads/main/data/githubmirror/clean/vless.txt
 https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/refs/heads/main/mix/sub.html
 https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/refs/heads/main/vless.html
-https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_bl.txt
 https://raw.githubusercontent.com/Surfboardv2ray/TGParse/refs/heads/main/configtg.txt
 https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/separated_by_protocol/vless.txt
 https://demo.wuqb2i4f.workers.dev/20cf4d65-f3ac-4266-8148-76de9e1eac6e/configs?sub=Leon406

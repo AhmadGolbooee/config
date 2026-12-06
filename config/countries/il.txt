@@ -1,3 +1,0 @@
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=tcp#%F0%9F%87%AE%F0%9F%87%B1
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?encryption=none&type=grpc&security=reality&serviceName=6b8f273de0a8&sni=00a70eg.il1.safetunn.shop&fp=firefox&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&sid=93dc5bd3c245edc3#%F0%9F%87%AE%F0%9F%87%B1
-vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?&security=tls&fp=chrome&sni=de5.omgcloud.ru&type=grpc&serviceName=&mode=gun#%F0%9F%87%AE%F0%9F%87%B1

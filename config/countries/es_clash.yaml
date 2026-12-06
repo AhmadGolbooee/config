@@ -61,178 +61,33 @@ dns:
 
 proxies:
   - name: "🇪🇸_1"
-    type: vless
-    server: "164.5.225.105"
+    type: ss
+    server: "108.181.121.178"
     port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    cipher: "chacha20-ietf-poly1305"
+    password: "WSyL4XTwNsdv"
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "03e488t.es10.nodegate.club"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo"
-      short-id: "bd35558b17a4930b"
-    flow: "xtls-rprx-vision"
   - name: "🇪🇸_2"
-    type: vless
-    server: "196.242.3.9"
+    type: ss
+    server: "108.181.121.170"
     port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "c12d96t.es7.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w"
-      short-id: "81aa48dc17a132ee"
   - name: "🇪🇸_3"
-    type: vless
-    server: "13.141.37.106"
+    type: ss
+    server: "108.181.121.178"
     port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    cipher: "chacha20-ietf-poly1305"
+    password: "WSyL4XTwNsdv"
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "3eee18g.es7.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM"
-      short-id: "bcdf2f17d7371e1c"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "014330a0bc49"
   - name: "🇪🇸_4"
-    type: vless
-    server: "13.143.137.15"
-    port: 31001
-    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc"
-      short-id: "5bc6cbb663c9561d"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇸_5"
-    type: vless
-    server: "46.28.71.247"
+    type: ss
+    server: "108.181.121.170"
     port: 443
-    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
-      short-id: "0dfc23fe80778c00"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇸_6"
-    type: vless
-    server: "185.71.216.177"
-    port: 2195
-    uuid: "9654f1a9-8dbc-4897-85ea-c077a52b3857"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI"
-      short-id: "3869d49a9a79e06a"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇸_7"
-    type: vless
-    server: "196.245.52.173"
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "035677g.es2.hopnode.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU"
-      short-id: "a682bd9b1dc20feb"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "fd7b2ebfdde7"
-  - name: "🇪🇸_8"
-    type: vless
-    server: "185.71.216.94"
-    port: 2195
-    uuid: "9654f1a9-8dbc-4897-85ea-c077a52b3857"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI"
-      short-id: "3869d49a9a79e06a"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇸_9"
-    type: vless
-    server: "199.19.77.75"
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "035677g.es2.hopnode.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU"
-      short-id: "a682bd9b1dc20feb"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "fd7b2ebfdde7"
-  - name: "🇪🇸_10"
-    type: vless
-    server: "196.242.10.24"
-    port: 443
-    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "ea22e7t.es4.nodegate.club"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8"
-      short-id: "efe2b02155fac1e4"
-  - name: "🇪🇸_11"
-    type: vless
-    server: "035677g.es2.hopnode.icu"
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "035677g.es2.hopnode.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU"
-      short-id: "a682bd9b1dc20feb"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "fd7b2ebfdde7"
-  - name: "🇪🇸_12"
-    type: vless
-    server: "e89a95t.es4.nodegate.club"
-    port: 443
-    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "e89a95t.es4.nodegate.club"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM"
-      short-id: "8723d5f85a95359d"
 
 proxy-groups:
   - name: "PROXY"
@@ -253,14 +108,6 @@ proxy-groups:
       - "🇪🇸_2"
       - "🇪🇸_3"
       - "🇪🇸_4"
-      - "🇪🇸_5"
-      - "🇪🇸_6"
-      - "🇪🇸_7"
-      - "🇪🇸_8"
-      - "🇪🇸_9"
-      - "🇪🇸_10"
-      - "🇪🇸_11"
-      - "🇪🇸_12"
 
 
   - name: "Load Balance"
@@ -273,14 +120,6 @@ proxy-groups:
       - "🇪🇸_2"
       - "🇪🇸_3"
       - "🇪🇸_4"
-      - "🇪🇸_5"
-      - "🇪🇸_6"
-      - "🇪🇸_7"
-      - "🇪🇸_8"
-      - "🇪🇸_9"
-      - "🇪🇸_10"
-      - "🇪🇸_11"
-      - "🇪🇸_12"
 
 rules:
   - MATCH,PROXY

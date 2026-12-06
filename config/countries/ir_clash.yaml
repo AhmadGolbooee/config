@@ -61,23 +61,19 @@ dns:
 
 proxies:
   - name: "🇮🇷_1"
-    type: vless
-    server: "v5p.sabermusic.ir"
+    type: ss
+    server: "dkstatics-public.digikala.com"
     port: 443
-    uuid: "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    cipher: "none"
+    password: "RSzEIkk2EsHEAVj15N5E/A=="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v5p.sabermusic.ir"
   - name: "🇮🇷_2"
-    type: vless
-    server: "5.61.28.51"
+    type: ss
+    server: "dkstatics-public.digikala.com"
     port: 443
-    uuid: "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    cipher: "none"
+    password: "RSzEIkk2EsHEAVj15N5E/A=="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v5p.sabermusic.ir"
 
 proxy-groups:
   - name: "PROXY"
