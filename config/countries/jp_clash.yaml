@@ -62,245 +62,250 @@ dns:
 proxies:
   - name: "🇯🇵_1"
     type: ss
-    server: "172.237.13.73"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "86d13a1c9e334f6b9e0373de70c51847"
-    udp: true
-  - name: "🇯🇵_2"
-    type: ss
-    server: "8.209.245.25"
+    server: "8.216.4.146"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵_2"
+    type: ss
+    server: "ipv4.ap-northeast-1.aws.proxy.moslb.com"
+    port: 8087
+    cipher: "chacha20-ietf-poly1305"
+    password: "fuckfuckxjpgfw"
+    udp: true
   - name: "🇯🇵_3"
     type: ss
-    server: "8.216.8.0"
+    server: "47.91.16.50"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_4"
     type: ss
-    server: "8.216.5.230"
+    server: "8.216.15.46"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_5"
     type: ss
-    server: "138.2.6.122"
-    port: 10001
-    cipher: "aes-128-gcm"
-    password: "Vk1Zid3Cjybl80vYCWPk/g=="
+    server: "8.216.18.167"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
   - name: "🇯🇵_6"
-    type: ss
-    server: "8.216.9.154"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_7"
-    type: ss
-    server: "8.209.249.190"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_8"
-    type: ss
-    server: "8.211.131.30"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_9"
-    type: ss
-    server: "jp.sth-outline.giize.com"
-    port: 1081
-    cipher: "chacha20-ietf-poly1305"
-    password: "JGDTowVz1zQjcA3II5u6mA"
-    udp: true
-  - name: "🇯🇵_10"
-    type: ss
-    server: "8.211.174.191"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_11"
-    type: ss
-    server: "47.74.27.11"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_12"
-    type: ss
-    server: "8.216.9.151"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_13"
     type: ss
     server: "8.211.132.94"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵_7"
+    type: ss
+    server: "8.211.174.191"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_8"
+    type: ss
+    server: "47.91.18.202"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_9"
+    type: ss
+    server: "8.216.6.19"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_10"
+    type: ss
+    server: "8.209.221.90"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_11"
+    type: ss
+    server: "8.216.18.173"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_12"
+    type: ss
+    server: "8.211.130.59"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_13"
+    type: ss
+    server: "8.216.5.89"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
   - name: "🇯🇵_14"
     type: ss
-    server: "47.74.40.243"
+    server: "47.91.15.111"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_15"
     type: ss
-    server: "172.237.13.73"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "86d13a1c9e334f6b9e0373de70c51847"
+    server: "8.216.15.30"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
   - name: "🇯🇵_16"
     type: ss
-    server: "8.216.16.98"
+    server: "8.216.14.94"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_17"
     type: ss
-    server: "168.138.205.100"
-    port: 53758
-    cipher: "aes-128-gcm"
-    password: "Bwlqh7GcFB"
-    udp: true
-  - name: "🇯🇵_18"
-    type: ss
-    server: "47.91.29.60"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_19"
-    type: ss
     server: "8.216.10.204"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_20"
-    type: ss
-    server: "8.216.1.127"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_21"
-    type: ss
-    server: "8.216.17.86"
-    port: 6666
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_22"
-    type: ss
-    server: "8.216.6.223"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_23"
-    type: ss
-    server: "8.216.18.170"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_24"
-    type: ss
-    server: "jp.sth-outline.giize.com"
-    port: 1081
-    cipher: "chacha20-ietf-poly1305"
-    password: "l687GgWVkR2hOKCmp799zA"
-    udp: true
-  - name: "🇯🇵_25"
-    type: ss
-    server: "8.216.15.55"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_26"
+  - name: "🇯🇵_18"
     type: ss
     server: "jpa.123069.xyz"
     port: 53758
     cipher: "aes-128-gcm"
     password: "Bwlqh7GcFB"
     udp: true
-  - name: "🇯🇵_27"
+  - name: "🇯🇵_19"
     type: ss
-    server: "8.209.196.11"
+    server: "8.211.154.126"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵_20"
+    type: ss
+    server: "47.74.40.243"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_21"
+    type: ss
+    server: "8.216.7.10"
+    port: 6666
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_22"
+    type: ss
+    server: "8.216.3.83"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_23"
+    type: ss
+    server: "8.216.9.217"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_24"
+    type: ss
+    server: "8.216.15.55"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_25"
+    type: ss
+    server: "8.216.8.84"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_26"
+    type: ss
+    server: "8.216.9.42"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_27"
+    type: ss
+    server: "168.138.205.100"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
+    udp: true
   - name: "🇯🇵_28"
     type: ss
-    server: "8.216.15.30"
+    server: "47.91.31.150"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_29"
     type: ss
-    server: "8.211.128.146"
+    server: "47.74.41.139"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_30"
     type: ss
-    server: "8.216.7.248"
+    server: "8.209.198.176"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_31"
     type: ss
-    server: "84.247.155.196"
-    port: 80
-    cipher: "aes-256-gcm"
-    password: "3eOFeNssde7PYYMv"
+    server: "161.33.38.253"
+    port: 443
+    cipher: "none"
+    password: "14b02e2a-8930-4afb-8412-ea4a4954ca5b"
     udp: true
+    plugin: v2ray-plugin
+    plugin-opts:
+      mode: "websocket"
+      path: "14b02e2a-8930-4afb-8412-ea4a4954ca5b/?ed\\=2560"
+      host: "ylnhh.us.ci"
   - name: "🇯🇵_32"
     type: ss
-    server: "8.211.129.80"
+    server: "8.211.174.60"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_33"
     type: ss
-    server: "47.74.24.29"
+    server: "8.216.8.176"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_34"
     type: ss
-    server: "8.216.4.146"
+    server: "8.209.221.183"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_35"
     type: ss
-    server: "8.216.9.15"
+    server: "8.216.19.169"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -314,478 +319,643 @@ proxies:
     udp: true
   - name: "🇯🇵_37"
     type: ss
-    server: "47.245.40.193"
+    server: "8.209.236.164"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_38"
     type: ss
-    server: "8.216.19.169"
+    server: "8.209.236.2"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
   - name: "🇯🇵_39"
     type: ss
-    server: "ipv4.ap-northeast-1.aws.proxy.moslb.com"
-    port: 8087
-    cipher: "chacha20-ietf-poly1305"
-    password: "fuckfuckxjpgfw"
+    server: "8.216.17.86"
+    port: 6666
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
   - name: "🇯🇵_40"
-    type: ss
-    server: "8.216.3.160"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_41"
-    type: ss
-    server: "8.216.4.158"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_42"
-    type: ss
-    server: "8.209.221.90"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_43"
-    type: ss
-    server: "8.216.14.94"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_44"
-    type: ss
-    server: "47.91.15.111"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_45"
-    type: ss
-    server: "47.74.9.21"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_46"
-    type: ss
-    server: "8.216.0.168"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_47"
-    type: ss
-    server: "8.216.14.14"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_48"
-    type: ss
-    server: "47.74.0.207"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_49"
-    type: ss
-    server: "8.209.199.75"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_50"
-    type: ss
-    server: "84.247.155.196"
-    port: 80
-    cipher: "aes-256-gcm"
-    password: "3eOFeNssde7PYYMv"
-    udp: true
-  - name: "🇯🇵_51"
-    type: ss
-    server: "47.74.40.77"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_52"
-    type: ss
-    server: "8.209.221.183"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_53"
-    type: ss
-    server: "47.91.16.50"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_54"
-    type: ss
-    server: "8.209.236.2"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_55"
-    type: ss
-    server: "47.74.49.154"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_56"
-    type: ss
-    server: "8.216.9.41"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_57"
-    type: ss
-    server: "47.74.18.249"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_58"
     type: ss
     server: "8.216.11.25"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_59"
-    type: ss
-    server: "8.209.253.213"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_60"
-    type: ss
-    server: "8.216.7.10"
-    port: 6666
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_61"
-    type: ss
-    server: "8.216.17.19"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_62"
-    type: ss
-    server: "8.216.17.189"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_63"
-    type: ss
-    server: "8.216.6.19"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_64"
-    type: ss
-    server: "8.209.236.164"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_65"
-    type: ss
-    server: "47.91.15.175"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_66"
-    type: ss
-    server: "8.216.18.189"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_67"
-    type: ss
-    server: "8.211.130.59"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_68"
-    type: ss
-    server: "168.138.205.100"
-    port: 53758
-    cipher: "aes-128-gcm"
-    password: "Bwlqh7GcFB"
-    udp: true
-  - name: "🇯🇵_69"
-    type: ss
-    server: "8.209.198.176"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_70"
-    type: ss
-    server: "8.216.18.139"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_71"
-    type: ss
-    server: "47.74.17.125"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_72"
-    type: ss
-    server: "47.245.54.15"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_73"
-    type: ss
-    server: "8.211.154.126"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_74"
-    type: ss
-    server: "8.216.8.176"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_75"
-    type: ss
-    server: "8.216.8.135"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_76"
-    type: ss
-    server: "8.216.18.167"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_77"
-    type: ss
-    server: "8.216.9.217"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_78"
-    type: ss
-    server: "8.209.249.205"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_79"
-    type: ss
-    server: "161.33.38.253"
-    port: 443
-    cipher: "none"
-    password: "14b02e2a-8930-4afb-8412-ea4a4954ca5b"
-    udp: true
-    plugin: v2ray-plugin
-    plugin-opts:
-      mode: "websocket"
-      path: "14b02e2a-8930-4afb-8412-ea4a4954ca5b/?ed\\=2560"
-      host: "ylnhh.us.ci"
-  - name: "🇯🇵_80"
-    type: ss
-    server: "8.216.9.42"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_81"
-    type: ss
-    server: "8.216.9.142"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_82"
-    type: ss
-    server: "47.245.42.226"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_83"
-    type: ss
-    server: "8.216.7.48"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_84"
-    type: ss
-    server: "84.247.155.196"
-    port: 443
-    cipher: "aes-256-gcm"
-    password: "3eOFeNssde7PYYMv"
-    udp: true
-  - name: "🇯🇵_85"
-    type: ss
-    server: "47.245.32.129"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_86"
-    type: ss
-    server: "47.91.2.13"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_87"
-    type: ss
-    server: "8.216.16.102"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_88"
+  - name: "🇯🇵_41"
     type: ss
     server: "8.216.17.52"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_89"
+  - name: "🇯🇵_42"
     type: ss
-    server: "8.216.5.89"
+    server: "8.216.18.139"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_90"
+  - name: "🇯🇵_43"
     type: ss
-    server: "47.91.31.150"
+    server: "8.216.17.19"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_91"
+  - name: "🇯🇵_44"
     type: ss
-    server: "jp.sth-outline.giize.com"
-    port: 1081
-    cipher: "chacha20-ietf-poly1305"
-    password: "r711ALsXTIQgmPTvUCqVkw"
-    udp: true
-  - name: "🇯🇵_92"
-    type: ss
-    server: "8.216.18.173"
+    server: "47.245.40.193"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_93"
-    type: ss
-    server: "8.211.174.60"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_94"
-    type: ss
-    server: "8.216.3.83"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_95"
-    type: ss
-    server: "47.74.41.139"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵_96"
+  - name: "🇯🇵_45"
     type: ss
     server: "84.247.155.196"
-    port: 443
+    port: 80
     cipher: "aes-256-gcm"
     password: "3eOFeNssde7PYYMv"
     udp: true
-  - name: "🇯🇵_97"
+  - name: "🇯🇵_46"
     type: ss
-    server: "8.209.222.150"
+    server: "8.216.4.158"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_98"
+  - name: "🇯🇵_47"
+    type: ss
+    server: "8.216.9.151"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_48"
+    type: ss
+    server: "47.74.49.154"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_49"
+    type: ss
+    server: "47.74.24.29"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_50"
+    type: ss
+    server: "8.209.249.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_51"
+    type: ss
+    server: "8.216.6.223"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_52"
     type: ss
     server: "8.209.197.190"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_99"
+  - name: "🇯🇵_53"
     type: ss
-    server: "47.91.18.202"
+    server: "47.91.2.13"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_100"
+  - name: "🇯🇵_54"
     type: ss
-    server: "ipv4.ap-northeast-1.aws.proxy.moslb.com"
-    port: 8087
+    server: "8.216.16.102"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_55"
+    type: ss
+    server: "8.209.253.213"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_56"
+    type: ss
+    server: "8.211.131.30"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_57"
+    type: ss
+    server: "8.211.129.80"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_58"
+    type: ss
+    server: "172.237.13.73"
+    port: 1080
     cipher: "chacha20-ietf-poly1305"
-    password: "fuckfuckxjpgfw"
+    password: "86d13a1c9e334f6b9e0373de70c51847"
     udp: true
-  - name: "🇯🇵_101"
+  - name: "🇯🇵_59"
     type: ss
-    server: "8.216.8.84"
+    server: "8.216.9.142"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵_102"
+  - name: "🇯🇵_60"
     type: ss
-    server: "jpa.123069.xyz"
-    port: 53758
-    cipher: "aes-128-gcm"
-    password: "Bwlqh7GcFB"
+    server: "8.216.9.154"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
-  - name: "🇯🇵_103"
+  - name: "🇯🇵_61"
+    type: ss
+    server: "8.211.128.146"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_62"
     type: ss
     server: "8.216.9.190"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵_63"
+    type: ss
+    server: "8.209.245.25"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_64"
+    type: ss
+    server: "8.216.9.15"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_65"
+    type: ss
+    server: "8.216.18.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_66"
+    type: ss
+    server: "8.216.1.127"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_67"
+    type: ss
+    server: "47.74.17.125"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_68"
+    type: ss
+    server: "ipv4.ap-northeast-1.aws.proxy.moslb.com"
+    port: 8087
+    cipher: "chacha20-ietf-poly1305"
+    password: "fuckfuckxjpgfw"
+    udp: true
+  - name: "🇯🇵_69"
+    type: ss
+    server: "8.209.199.75"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_70"
+    type: ss
+    server: "8.209.196.11"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_71"
+    type: ss
+    server: "8.216.7.48"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_72"
+    type: ss
+    server: "jpa.123069.xyz"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
+    udp: true
+  - name: "🇯🇵_73"
+    type: ss
+    server: "47.74.9.21"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_74"
+    type: ss
+    server: "8.216.14.14"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_75"
+    type: ss
+    server: "8.216.16.98"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_76"
+    type: ss
+    server: "jp.sth-outline.giize.com"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "l687GgWVkR2hOKCmp799zA"
+    udp: true
+  - name: "🇯🇵_77"
+    type: ss
+    server: "138.2.6.122"
+    port: 10001
+    cipher: "aes-128-gcm"
+    password: "Vk1Zid3Cjybl80vYCWPk/g=="
+    udp: true
+  - name: "🇯🇵_78"
+    type: ss
+    server: "8.216.5.230"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_79"
+    type: ss
+    server: "8.209.222.150"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_80"
+    type: ss
+    server: "47.74.18.249"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_81"
+    type: ss
+    server: "8.216.7.248"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_82"
+    type: ss
+    server: "47.91.15.175"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_83"
+    type: ss
+    server: "8.216.8.135"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_84"
+    type: ss
+    server: "47.245.42.226"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_85"
+    type: ss
+    server: "8.216.8.0"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_86"
+    type: ss
+    server: "47.74.40.77"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_87"
+    type: ss
+    server: "47.245.54.15"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_88"
+    type: ss
+    server: "8.216.0.168"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_89"
+    type: ss
+    server: "47.91.29.60"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_90"
+    type: ss
+    server: "47.245.32.129"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_91"
+    type: ss
+    server: "84.247.155.196"
+    port: 80
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵_92"
+    type: ss
+    server: "8.216.18.170"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_93"
+    type: ss
+    server: "47.74.0.207"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_94"
+    type: ss
+    server: "jp.sth-outline.giize.com"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "r711ALsXTIQgmPTvUCqVkw"
+    udp: true
+  - name: "🇯🇵_95"
+    type: ss
+    server: "168.138.205.100"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
+    udp: true
+  - name: "🇯🇵_96"
+    type: ss
+    server: "8.209.249.205"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_97"
+    type: ss
+    server: "172.237.13.73"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "86d13a1c9e334f6b9e0373de70c51847"
+    udp: true
+  - name: "🇯🇵_98"
+    type: ss
+    server: "8.216.17.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_99"
+    type: ss
+    server: "84.247.155.196"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵_100"
+    type: ss
+    server: "8.216.3.160"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_101"
+    type: ss
+    server: "jp.sth-outline.giize.com"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "JGDTowVz1zQjcA3II5u6mA"
+    udp: true
+  - name: "🇯🇵_102"
+    type: ss
+    server: "47.74.27.11"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_103"
+    type: ss
+    server: "8.216.9.41"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_104"
+    type: ss
+    server: "84.247.155.196"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵_105"
+    type: vless
+    server: "158.101.151.157"
+    port: 443
+    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
+      short-id: "684c7531e599dec0"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_106"
+    type: vless
+    server: "140.238.55.215"
+    port: 46935
+    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
+      short-id: "e582410c5e3ccd68"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_107"
+    type: vless
+    server: "jp.075661.xyz"
+    port: 46935
+    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
+      short-id: "e582410c5e3ccd68"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_108"
+    type: vless
+    server: "38.207.136.179"
+    port: 443
+    uuid: "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co"
+      short-id: "e60808a5876b245d"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_109"
+    type: vless
+    server: "103.137.215.121"
+    port: 443
+    uuid: "7d68db13-75fc-4b2f-a2c6-e4923dc3d308"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA"
+      short-id: "9de0781494911ff3"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_110"
+    type: vless
+    server: "209.33.173.237"
+    port: 443
+    uuid: "49a0f107-fb57-4df8-ab7f-d69e24bf6840"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "sE5nPyThFKgO_Qzi3K6n4a8ilqOpXuzzzyPruPLUXCM"
+      short-id: "5d8e7fbd"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_111"
+    type: vless
+    server: "31.76.91.98"
+    port: 443
+    uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fuji.etherhub.cc"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg"
+      short-id: "bd6f67b6b2152b45"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_112"
+    type: vless
+    server: "46.250.250.149"
+    port: 2053
+    uuid: "e7109e79-7211-445a-a8e5-8a2c914bee9c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE"
+      short-id: "1ae3e2a180b2e0f8"
+  - name: "🇯🇵_113"
+    type: vless
+    server: "185.71.216.177"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_114"
+    type: vless
+    server: "154.36.152.216"
+    port: 443
+    uuid: "052ad41f-7cf5-4027-b14d-c90f89e46103"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "dv37ircK63KvcVZwv3XJiUXvOsiP-dEsZQ3gXDdPmRs"
+      short-id: "a3f7c2e1b9d4"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_115"
+    type: vless
+    server: "185.71.216.94"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_116"
+    type: vless
+    server: "129.225.195.40"
+    port: 443
+    uuid: "6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "oracle2.hdgame.top"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -905,6 +1075,19 @@ proxy-groups:
       - "🇯🇵_101"
       - "🇯🇵_102"
       - "🇯🇵_103"
+      - "🇯🇵_104"
+      - "🇯🇵_105"
+      - "🇯🇵_106"
+      - "🇯🇵_107"
+      - "🇯🇵_108"
+      - "🇯🇵_109"
+      - "🇯🇵_110"
+      - "🇯🇵_111"
+      - "🇯🇵_112"
+      - "🇯🇵_113"
+      - "🇯🇵_114"
+      - "🇯🇵_115"
+      - "🇯🇵_116"
 
 
   - name: "Load Balance"
@@ -1016,6 +1199,19 @@ proxy-groups:
       - "🇯🇵_101"
       - "🇯🇵_102"
       - "🇯🇵_103"
+      - "🇯🇵_104"
+      - "🇯🇵_105"
+      - "🇯🇵_106"
+      - "🇯🇵_107"
+      - "🇯🇵_108"
+      - "🇯🇵_109"
+      - "🇯🇵_110"
+      - "🇯🇵_111"
+      - "🇯🇵_112"
+      - "🇯🇵_113"
+      - "🇯🇵_114"
+      - "🇯🇵_115"
+      - "🇯🇵_116"
 
 rules:
   - MATCH,PROXY

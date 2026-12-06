@@ -1,2 +1,4 @@
 ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0=@dkstatics-public.digikala.com:443#%F0%9F%87%AE%F0%9F%87%B7
 ss://bm9uZTpSU3pFSWtrMkVzSEVBVmoxNU41RS9BPT0@dkstatics-public.digikala.com:443#%F0%9F%87%AE%F0%9F%87%B7
+vless://d4620566-8c68-477c-a97a-887fdf2502e1@ir9.mobileemdad.top:443?encryption=none&security=reality&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=play.google.com&fp=firefox&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&sid=aefc7f3722#%F0%9F%87%AE%F0%9F%87%B7
+vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?encryption=none&security=tls&type=tcp&headerType=none#%F0%9F%87%AE%F0%9F%87%B7

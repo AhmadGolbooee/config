@@ -1,0 +1,1 @@
+vless://fdbffe99-2c3f-4e6e-8f95-b630986fba22@vde.b.qaz.it.com:9543?type=tcp&security=reality&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#%F0%9F%87%B5%F0%9F%87%B8

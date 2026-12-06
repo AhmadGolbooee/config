@@ -79,15 +79,259 @@ proxies:
     server: "tr.subscriptionservice.ir"
     port: 2089
     cipher: "chacha20-ietf-poly1305"
-    password: "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    password: "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
     udp: true
   - name: "🇹🇷_4"
     type: ss
     server: "tr.subscriptionservice.ir"
     port: 2089
     cipher: "chacha20-ietf-poly1305"
-    password: "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+    password: "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     udp: true
+  - name: "🇹🇷_5"
+    type: vless
+    server: "185.71.216.177"
+    port: 2195
+    uuid: "9654f1a9-8dbc-4897-85ea-c077a52b3857"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI"
+      short-id: "3869d49a9a79e06a"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_6"
+    type: vless
+    server: "185.71.216.95"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_7"
+    type: vless
+    server: "37.221.76.116"
+    port: 2088
+    uuid: "74821d64-581c-4461-b92d-d61827ab7452"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo"
+      short-id: "66d62ef550107695"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_8"
+    type: vless
+    server: "185.71.216.177"
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_9"
+    type: vless
+    server: "185.71.216.94"
+    port: 2091
+    uuid: "c4d6567e-c46e-410f-95ab-ac3a61e030f3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k"
+      short-id: "08a4b1f473932632"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_10"
+    type: vless
+    server: "ingress.zhaopn.xyz"
+    port: 443
+    uuid: "b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "share.zhaopn.xyz"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4"
+      short-id: "7d9724c85fb9711a"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_11"
+    type: vless
+    server: "185.71.216.95"
+    port: 2088
+    uuid: "74821d64-581c-4461-b92d-d61827ab7452"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo"
+      short-id: "66d62ef550107695"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_12"
+    type: vless
+    server: "37.221.76.117"
+    port: 2091
+    uuid: "c4d6567e-c46e-410f-95ab-ac3a61e030f3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k"
+      short-id: "08a4b1f473932632"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_13"
+    type: vless
+    server: "37.221.76.116"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_14"
+    type: vless
+    server: "37.221.76.117"
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_15"
+    type: vless
+    server: "tajomk.co.uk"
+    port: 2083
+    uuid: "b56a7590-d6fc-461f-8bbf-bbaa02e33747"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "tajomk.co.uk"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU"
+      short-id: "8f1672adae6b9a11"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_16"
+    type: vless
+    server: "188.132.174.237"
+    port: 44309
+    uuid: "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    udp: true
+  - name: "🇹🇷_17"
+    type: vless
+    server: "144.31.130.96"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "tr1.nfnpx.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I"
+      short-id: "76fcb5564b425e62"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_18"
+    type: vless
+    server: "020684g.us3.nodegate.club"
+    port: 443
+    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "020684g.us3.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o"
+      short-id: "49fc8f7b5d9f71ad"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "7d66dffa43a4"
+  - name: "🇹🇷_19"
+    type: vless
+    server: "37.221.76.117"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_20"
+    type: vless
+    server: "a8083et.de28.hopnode.icu"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a8083et.de28.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM"
+      short-id: "39496c3904d5ab31"
+  - name: "🇹🇷_21"
+    type: vless
+    server: "155.103.69.122"
+    port: 443
+    uuid: "d54a7bcb-8ef0-4048-8098-e1864293880c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "natashka.vvzzkontaktezzvv.garden"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE"
+      short-id: "ff776ff77be48b88"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_22"
+    type: vless
+    server: "37.221.76.116"
+    port: 2090
+    uuid: "f131d292-d3c2-42b3-bcea-f9712c31b303"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk"
+      short-id: "bb472a184677af64"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -108,6 +352,24 @@ proxy-groups:
       - "🇹🇷_2"
       - "🇹🇷_3"
       - "🇹🇷_4"
+      - "🇹🇷_5"
+      - "🇹🇷_6"
+      - "🇹🇷_7"
+      - "🇹🇷_8"
+      - "🇹🇷_9"
+      - "🇹🇷_10"
+      - "🇹🇷_11"
+      - "🇹🇷_12"
+      - "🇹🇷_13"
+      - "🇹🇷_14"
+      - "🇹🇷_15"
+      - "🇹🇷_16"
+      - "🇹🇷_17"
+      - "🇹🇷_18"
+      - "🇹🇷_19"
+      - "🇹🇷_20"
+      - "🇹🇷_21"
+      - "🇹🇷_22"
 
 
   - name: "Load Balance"
@@ -120,6 +382,24 @@ proxy-groups:
       - "🇹🇷_2"
       - "🇹🇷_3"
       - "🇹🇷_4"
+      - "🇹🇷_5"
+      - "🇹🇷_6"
+      - "🇹🇷_7"
+      - "🇹🇷_8"
+      - "🇹🇷_9"
+      - "🇹🇷_10"
+      - "🇹🇷_11"
+      - "🇹🇷_12"
+      - "🇹🇷_13"
+      - "🇹🇷_14"
+      - "🇹🇷_15"
+      - "🇹🇷_16"
+      - "🇹🇷_17"
+      - "🇹🇷_18"
+      - "🇹🇷_19"
+      - "🇹🇷_20"
+      - "🇹🇷_21"
+      - "🇹🇷_22"
 
 rules:
   - MATCH,PROXY

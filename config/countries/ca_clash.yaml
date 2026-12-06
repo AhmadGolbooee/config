@@ -62,94 +62,94 @@ dns:
 proxies:
   - name: "🇨🇦_1"
     type: ss
-    server: "134.195.198.163"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "PmCqK98WqhSC"
-    udp: true
-  - name: "🇨🇦_2"
-    type: ss
-    server: "192.99.151.230"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦_3"
-    type: ss
-    server: "51.79.49.116"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
-  - name: "🇨🇦_4"
-    type: ss
-    server: "51.222.12.127"
-    port: 445
-    cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
-    udp: true
-  - name: "🇨🇦_5"
-    type: ss
-    server: "51.222.155.113"
-    port: 5601
-    cipher: "aes-256-gcm"
-    password: "Y6R9pAtvxxzmGC"
-    udp: true
-  - name: "🇨🇦_6"
-    type: ss
-    server: "51.79.85.185"
-    port: 8118
+    server: "51.79.64.198"
+    port: 8119
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
     udp: true
-  - name: "🇨🇦_7"
+  - name: "🇨🇦_2"
     type: ss
     server: "51.222.200.165"
     port: 5000
     cipher: "aes-256-gcm"
     password: "Y6R9pAtvxxzmGC"
     udp: true
-  - name: "🇨🇦_8"
-    type: ss
-    server: "51.222.136.236"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
-  - name: "🇨🇦_9"
-    type: ss
-    server: "134.195.198.163"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "PmCqK98WqhSC"
-    udp: true
-  - name: "🇨🇦_10"
-    type: ss
-    server: "184.107.106.78"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦_11"
-    type: ss
-    server: "184.107.106.77"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦_12"
+  - name: "🇨🇦_3"
     type: ss
     server: "192.99.151.230"
     port: 8388
     cipher: "aes-256-gcm"
     password: "itzvpn@321"
     udp: true
-  - name: "🇨🇦_13"
+  - name: "🇨🇦_4"
     type: ss
-    server: "51.79.64.198"
-    port: 8119
+    server: "51.222.155.113"
+    port: 5601
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
+    udp: true
+  - name: "🇨🇦_5"
+    type: ss
+    server: "51.79.85.185"
+    port: 8118
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
+    udp: true
+  - name: "🇨🇦_6"
+    type: ss
+    server: "134.195.198.163"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "PmCqK98WqhSC"
+    udp: true
+  - name: "🇨🇦_7"
+    type: ss
+    server: "51.79.49.116"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "🇨🇦_8"
+    type: ss
+    server: "51.222.155.32"
+    port: 5003
+    cipher: "aes-256-gcm"
+    password: "g5MeD6Ft3CWlJId"
+    udp: true
+  - name: "🇨🇦_9"
+    type: ss
+    server: "51.222.136.236"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "🇨🇦_10"
+    type: ss
+    server: "192.99.151.230"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "🇨🇦_11"
+    type: ss
+    server: "184.107.106.78"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "🇨🇦_12"
+    type: ss
+    server: "51.79.49.116"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "🇨🇦_13"
+    type: ss
+    server: "51.222.200.165"
+    port: 5000
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
     udp: true
   - name: "🇨🇦_14"
     type: ss
@@ -160,67 +160,153 @@ proxies:
     udp: true
   - name: "🇨🇦_15"
     type: ss
-    server: "184.107.106.78"
+    server: "184.107.106.77"
     port: 8388
     cipher: "aes-256-gcm"
     password: "itzvpn@321"
     udp: true
   - name: "🇨🇦_16"
     type: ss
-    server: "54.39.96.233"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "gpw3chbi1bquce0s"
-    udp: true
-  - name: "🇨🇦_17"
-    type: ss
-    server: "51.222.155.32"
-    port: 5003
-    cipher: "aes-256-gcm"
-    password: "g5MeD6Ft3CWlJId"
-    udp: true
-  - name: "🇨🇦_18"
-    type: ss
     server: "51.222.155.113"
     port: 5601
     cipher: "aes-256-gcm"
     password: "Y6R9pAtvxxzmGC"
     udp: true
+  - name: "🇨🇦_17"
+    type: ss
+    server: "134.195.198.163"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "PmCqK98WqhSC"
+    udp: true
+  - name: "🇨🇦_18"
+    type: ss
+    server: "54.39.96.233"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "gpw3chbi1bquce0s"
+    udp: true
   - name: "🇨🇦_19"
-    type: ss
-    server: "51.222.200.165"
-    port: 5000
-    cipher: "aes-256-gcm"
-    password: "Y6R9pAtvxxzmGC"
-    udp: true
-  - name: "🇨🇦_20"
-    type: ss
-    server: "184.107.106.77"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦_21"
-    type: ss
-    server: "51.79.49.116"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
-  - name: "🇨🇦_22"
-    type: ss
-    server: "51.222.200.165"
-    port: 5000
-    cipher: "aes-256-gcm"
-    password: "Y6R9pAtvxxzmGC"
-    udp: true
-  - name: "🇨🇦_23"
     type: ss
     server: "15.235.121.109"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "bel7vxco6e742k9y"
     udp: true
+  - name: "🇨🇦_20"
+    type: ss
+    server: "51.222.200.165"
+    port: 5000
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
+    udp: true
+  - name: "🇨🇦_21"
+    type: ss
+    server: "184.107.106.77"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "🇨🇦_22"
+    type: ss
+    server: "51.222.12.127"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+    udp: true
+  - name: "🇨🇦_23"
+    type: ss
+    server: "184.107.106.78"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "🇨🇦_24"
+    type: vless
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_25"
+    type: vless
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
+  - name: "🇨🇦_26"
+    type: vless
+    server: "185.71.216.177"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_27"
+    type: vless
+    server: "66.163.113.197"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
+  - name: "🇨🇦_28"
+    type: vless
+    server: "185.71.216.95"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_29"
+    type: vless
+    server: "185.71.216.94"
+    port: 2093
+    uuid: "8b7a8f61-74c0-491f-bbba-ea153edb1a4b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM"
+      short-id: "8a9725533854a7e8"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇦_30"
+    type: vless
+    server: "66.163.113.9"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
 
 proxy-groups:
   - name: "PROXY"
@@ -260,6 +346,13 @@ proxy-groups:
       - "🇨🇦_21"
       - "🇨🇦_22"
       - "🇨🇦_23"
+      - "🇨🇦_24"
+      - "🇨🇦_25"
+      - "🇨🇦_26"
+      - "🇨🇦_27"
+      - "🇨🇦_28"
+      - "🇨🇦_29"
+      - "🇨🇦_30"
 
 
   - name: "Load Balance"
@@ -291,6 +384,13 @@ proxy-groups:
       - "🇨🇦_21"
       - "🇨🇦_22"
       - "🇨🇦_23"
+      - "🇨🇦_24"
+      - "🇨🇦_25"
+      - "🇨🇦_26"
+      - "🇨🇦_27"
+      - "🇨🇦_28"
+      - "🇨🇦_29"
+      - "🇨🇦_30"
 
 rules:
   - MATCH,PROXY

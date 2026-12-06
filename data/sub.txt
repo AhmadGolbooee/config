@@ -45,8 +45,6 @@ https://raw.githubusercontent.com/10ium/V2rayCollectorLite/main/vless_iran.txt
 https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_vless_iran.txt
 https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/converted.txt
 https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/mixed_iran.txt
-https://alley.serv00.net/1
-https://alley.serv00.net/2
 https://etoneya.su/1
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/vless/443.txt
 https://raw.githubusercontent.com/10ium/V2Hub3/main/Split/Base64/vless

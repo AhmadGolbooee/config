@@ -74,6 +74,29 @@ proxies:
     cipher: "none"
     password: "RSzEIkk2EsHEAVj15N5E/A=="
     udp: true
+  - name: "🇮🇷_3"
+    type: vless
+    server: "ir9.mobileemdad.top"
+    port: 443
+    uuid: "d4620566-8c68-477c-a97a-887fdf2502e1"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "play.google.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ"
+      short-id: "aefc7f3722"
+    flow: "xtls-rprx-vision"
+  - name: "🇮🇷_4"
+    type: vless
+    server: "v5p.sabermusic.ir"
+    port: 443
+    uuid: "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v5p.sabermusic.ir"
 
 proxy-groups:
   - name: "PROXY"
@@ -92,6 +115,8 @@ proxy-groups:
     proxies:
       - "🇮🇷_1"
       - "🇮🇷_2"
+      - "🇮🇷_3"
+      - "🇮🇷_4"
 
 
   - name: "Load Balance"
@@ -102,6 +127,8 @@ proxy-groups:
     proxies:
       - "🇮🇷_1"
       - "🇮🇷_2"
+      - "🇮🇷_3"
+      - "🇮🇷_4"
 
 rules:
   - MATCH,PROXY

@@ -8,79 +8,90 @@
 # A config served by several sources is matched by identity (proto, host, port,
 # credentials), so names, query order and encoding do not affect the result.
 #
-# 69 sources, 1 failed to fetch
+# 79 sources, 2 failed to fetch
 
-# ── Top 69 ──
+# ── Top 79 ──
 # healthy  rate    live  exclusive  source
-   3/3     100.00%     3         0  https://raw.githubusercontent.com/kort0881/vpn-checker-backend/main/checked/RU_Best/ru_white_part3.txt
- 211/213    99.06%   212         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml
- 211/213    99.06%   212         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
- 315/318    99.06%   315         0  https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate
- 315/318    99.06%   315         0  https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate#v2freehub
- 182/184    98.91%   183         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml
- 182/184    98.91%   183         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt
- 315/325    96.92%   317         0  https://raw.githubusercontent.com/hamedp-71/Sub_Checker_Creator/refs/heads/main/final.txt
- 265/274    96.72%   268         0  https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt
- 265/274    96.72%   268         0  https://raw.githubusercontent.com/Danialsamadi/v2go/refs/heads/main/AllConfigsSub.txt
- 577/607    95.06%   591         3  https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/mixed_iran.txt
-  18/19     94.74%    18         0  https://github.com/ksenkovsolo/HardVPN-bypass-WhiteLists-/raw/refs/heads/main/vpn-lte/WHITELIST-ALL.txt
-  18/19     94.74%    18         0  https://raw.githubusercontent.com/ksenkovsolo/HardVPN-bypass-WhiteLists-/refs/heads/main/vpn-lte/WHITELIST-ALL.txt
- 354/377    93.90%   367         7  https://raw.githubusercontent.com/VPNforWindowsSub/configs/refs/heads/master/full.txt
- 296/317    93.38%   302         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/self/tested/b64/merged.txt
- 296/317    93.38%   302         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/self/tested/merged.txt
-  84/91     92.31%    89         0  https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt
-  84/91     92.31%    89         0  https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt#(AzadNet.t.me
-  84/91     92.31%    89         0  https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt#(AzadNet.t.me)
-  84/91     92.31%    89         0  https://raw.githubusercontent.com/AzadNetCH/Clash/refs/heads/main/AzadNet.txt
-  84/91     92.31%    89         0  https://sub.azadnetch.workers.dev/AzadNetCH/Clash/main/AzadNet.txt#(AzadNet.t.me)
-  20/22     90.91%    20         0  https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub1.txt
- 220/253    86.96%   240         0  https://alley.serv00.net/1
- 220/253    86.96%   240         0  https://alley.serv00.net/2
- 220/253    86.96%   240         0  https://etoneya.su/1
- 222/310    71.61%   238         0  https://github.com/Argh94/Proxy-List/raw/refs/heads/main/All_Config.txt
- 222/310    71.61%   238         0  https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/All_Config.txt
-   5/7      71.43%     6         0  https://raw.githubusercontent.com/Ai123999/WhiteKeys/refs/heads/main/WhiteKeys
-   5/7      71.43%     6         0  https://raw.githubusercontent.com/Ai123999/WhiteeListSub/refs/heads/main/whitelistkeys
- 176/262    67.18%   189        22  https://raw.githubusercontent.com/v2rayNplus/v2rayNplus.github.io/main/configs.txt#v2rayNplus
- 182/308    59.09%   250         0  https://github.com/sakha1370/OpenRay/raw/refs/heads/main/output/all_valid_proxies.txt
- 182/308    59.09%   250         0  https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt
- 178/304    58.55%   245         1  https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/1.txt
- 406/780    52.05%   744         0  https://raw.githubusercontent.com/mheidari98/.proxy/main/all
- 406/780    52.05%   744         0  https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/all
- 315/626    50.32%   623       167  https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/refs/heads/main/mix/sub.html
- 159/324    49.07%   319         0  https://raw.githubusercontent.com/10ium/V2Hub3/main/merged
- 159/324    49.07%   319         0  https://raw.githubusercontent.com/10ium/V2Hub3/main/merged_base64
- 159/324    49.07%   319         0  https://raw.githubusercontent.com/10ium/V2Hub3/refs/heads/main/merged
- 334/699    47.78%   439         0  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed
- 334/699    47.78%   439         0  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/refs/heads/main/configtg.txt
- 355/761    46.65%   476         1  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt
- 362/782    46.29%   485         0  https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_Sub.txt
- 362/782    46.29%   485         0  https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt
- 362/782    46.29%   485         0  https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt
- 362/782    46.29%   485         0  https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt#9
- 362/782    46.29%   485         0  https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_base64_Sub.txt
- 262/578    45.33%   341         0  https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/mixed.yaml
- 262/578    45.33%   341         0  https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/mixed.yaml
- 253/799    31.66%   401         0  https://raw.githubusercontent.com/10ium/V2rayCollectorLite/main/mixed_iran.txt
- 253/799    31.66%   401         0  https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt
- 219/702    31.20%   311         0  https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/ss_iran.txt
- 219/702    31.20%   311         0  https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/refs/heads/main/ss_iran.txt
- 478/1799   26.57%   831         0  https://raw.githubusercontent.com/liMilCo/v2r/main/all_configs.txt
- 478/1799   26.57%   831         0  https://raw.githubusercontent.com/liMilCo/v2r/refs/heads/main/all_configs.txt
- 350/1611   21.73%   698         0  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt
- 350/1611   21.73%   698         0  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
- 219/1071   20.45%   333         0  https://github.com/yitong2333/proxy-minging/raw/refs/heads/main/v2ray.txt
- 219/1071   20.45%   333         0  https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt
- 507/2712   18.69%  1255      1087  https://raw.githubusercontent.com/10ium/V2ray-Config/main/All_Configs_Sub.txt
- 315/1709   18.43%   541         0  https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes
- 315/1709   18.43%   541         0  https://raw.githubusercontent.com/LalatinaHub/Mineral/master/result/nodes
- 315/1709   18.43%   541         0  https://raw.githubusercontent.com/LalatinaHub/Mineral/refs/heads/master/result/nodes
- 415/2787   14.89%   586       268  https://raw.githubusercontent.com/rasool083/v2ray-sub/refs/heads/main/sub.txt
- 403/3980   10.13%   846       780  https://raw.githubusercontent.com/rzhy1/11/master/sub/sub_merge_base64.txt
- 353/8189    4.31%  2993         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/b64/merged.txt
- 353/8189    4.31%  2993         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt
- 353/8189    4.31%  2993         0  https://raw.githubusercontent.com/shabane/kamaji/refs/heads/master/hub/merged.txt
-   0/49      0.00%     0         1  https://raw.githubusercontent.com/Giromo0/Collector/refs/heads/main/All_Configs_Sub.txt
+ 321/369    86.99%   366         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml
+ 321/369    86.99%   366         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt
+ 454/523    86.81%   511         0  https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate
+ 530/647    81.92%   627         0  https://raw.githubusercontent.com/hamedp-71/Sub_Checker_Creator/refs/heads/main/final.txt
+ 439/540    81.30%   534         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml
+ 439/540    81.30%   534         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
+ 422/551    76.59%   515         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/self/tested/b64/merged.txt
+ 422/551    76.59%   515         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/self/tested/merged.txt
+ 757/1136   66.64%  1083        12  https://raw.githubusercontent.com/VPNforWindowsSub/configs/refs/heads/master/full.txt
+ 292/439    66.51%   435        39  https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_bl.txt
+ 197/298    66.11%   284         0  https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/hamedp-71/_Trojan_hp.yaml
+ 177/269    65.80%   264         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/clash.yaml
+ 177/269    65.80%   264         0  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs.txt
+ 163/257    63.42%   250         0  https://github.com/ksenkovsolo/HardVPN-bypass-WhiteLists-/raw/refs/heads/main/vpn-lte/WHITELIST-ALL.txt
+ 163/257    63.42%   250         0  https://raw.githubusercontent.com/ksenkovsolo/HardVPN-bypass-WhiteLists-/refs/heads/main/vpn-lte/WHITELIST-ALL.txt
+ 397/635    62.52%   623         0  https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt
+ 126/234    53.85%   211         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/self/tested/b64/vless.txt
+ 126/234    53.85%   211         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/self/tested/vless.txt
+1281/2652   48.30%  2588       307  https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/mixed_iran.txt
+ 264/566    46.64%   428        34  https://raw.githubusercontent.com/v2rayNplus/v2rayNplus.github.io/main/configs.txt#v2rayNplus
+ 150/333    45.05%   322         0  https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.txt
+ 101/272    37.13%   268        35  https://raw.githubusercontent.com/kort0881/vpn-checker-backend/main/checked/RU_Best/ru_white_part3.txt
+ 203/558    36.38%   549        63  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
+ 130/361    36.01%   353         0  https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Protocol/vless.txt
+ 651/1861   34.98%  1770       243  https://etoneya.su/1
+ 112/326    34.36%   317         0  https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub1.txt
+ 259/763    33.94%   497        16  https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/All_Config.txt
+ 743/2590   28.69%  2204         0  https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt
+ 685/2689   25.47%  2238         1  https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/1.txt
+ 560/2282   24.54%  1955         0  https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/kind/vless.txt
+ 253/1166   21.70%  1100         0  https://raw.githubusercontent.com/10ium/V2Hub3/main/merged
+ 253/1166   21.70%  1100         0  https://raw.githubusercontent.com/10ium/V2Hub3/main/merged_base64
+ 701/4207   16.66%  2585         8  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs.txt
+ 454/2766   16.41%  1519        80  https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/mixed.yaml
+ 561/3529   15.90%  2100         0  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed
+ 561/3529   15.90%  2100         0  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/refs/heads/main/configtg.txt
+ 576/3765   15.30%  2210         0  https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_Sub.txt
+ 576/3765   15.30%  2210         0  https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt
+ 339/2238   15.15%  2181         1  https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/vless.txt
+1100/7398   14.87%  7178        56  https://raw.githubusercontent.com/mheidari98/.proxy/main/all
+ 783/5296   14.78%  2724        21  https://raw.githubusercontent.com/liMilCo/v2r/main/all_configs.txt
+ 394/2778   14.18%  1567         0  https://raw.githubusercontent.com/10ium/V2rayCollectorLite/main/mixed_iran.txt
+ 394/2778   14.18%  1567         0  https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_mixed_iran.txt
+ 169/1211   13.96%  1184         0  https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/detailed/vless/443.txt
+ 121/925    13.08%   800       327  https://raw.githubusercontent.com/Ai123999/WhiteKeys/refs/heads/main/WhiteKeys
+ 571/4777   11.95%  2486        14  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt
+ 367/3283   11.18%  1644       301  https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/ss_iran.txt
+  92/842    10.93%   778         0  https://raw.githubusercontent.com/10ium/V2Hub3/main/Split/Base64/vless
+  92/842    10.93%   778         0  https://raw.githubusercontent.com/10ium/V2Hub3/main/Split/Normal/vless
+ 695/6618   10.50%  6434         0  https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vless
+ 205/1986   10.32%  1248         1  https://raw.githubusercontent.com/Giromo0/Collector/refs/heads/main/All_Configs_Sub.txt
+ 831/8712    9.54%  4742      2588  https://raw.githubusercontent.com/rasool083/v2ray-sub/refs/heads/main/sub.txt
+ 305/3497    8.72%  1893         0  https://raw.githubusercontent.com/liMilCo/v2r/main/pro/vless.txt
+ 212/2544    8.33%  1617         0  https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/main/submerge/converted.txt
+ 183/2207    8.29%  1184         0  https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/vless.yaml
+ 697/8795    7.92%  6680        95  https://raw.githubusercontent.com/Argh73/VpnConfigCollector/refs/heads/main/Splitted-By-Protocol/Vless.txt
+ 212/2851    7.44%  1659         0  https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/vless
+ 243/3312    7.34%  1839        40  https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/separated_by_protocol/vless.txt
+ 214/2983    7.17%  1723         0  https://raw.githubusercontent.com/barry-far/V2ray-config/main/Splitted-By-Protocol/vless.txt
+ 227/3239    7.01%  1837         7  https://raw.githubusercontent.com/miladtahanian/V2RayScrapeByCountry/refs/heads/main/output_configs/Vless.txt
+ 223/3199    6.97%  1808         9  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/vless.txt
+ 123/1795    6.85%  1049         0  https://raw.githubusercontent.com/10ium/V2rayCollectorLite/main/vless_iran.txt
+ 123/1795    6.85%  1049         0  https://raw.githubusercontent.com/10ium/base64-encoder/main/encoded/10ium_vless_iran.txt
+1148/17102   6.71% 10412      2149  https://raw.githubusercontent.com/rzhy1/11/master/sub/sub_merge_base64.txt
+ 126/1940    6.49%  1032       122  https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/vless_iran.txt
+ 319/5703    5.59%  2707      2463  https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt
+ 313/6696    4.67%  6618       204  https://github.com/kort0881/vpn-vless-configs-russia/raw/refs/heads/main/data/githubmirror/clean/vless.txt
+ 489/11302   4.33%  6597       782  https://raw.githubusercontent.com/LalatinaHub/Mineral/master/result/nodes
+ 138/3496    3.95%  1954        12  https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/Vless.txt
+ 812/20599   3.94%  8748     10384  https://raw.githubusercontent.com/10ium/V2ray-Config/main/All_Configs_Sub.txt
+ 551/15030   3.67%  6175         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/b64/merged.txt
+ 551/15030   3.67%  6175         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt
+ 198/6841    2.89%  3190         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/b64/vless.txt
+ 198/6841    2.89%  3190         0  https://raw.githubusercontent.com/shabane/kamaji/master/hub/vless.txt
+ 553/19507   2.83% 19463       167  https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/refs/heads/main/mix/sub.html
+ 272/11295   2.41%  7184         0  https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Vless.txt
+ 237/18881   1.26% 18837         0  https://raw.githubusercontent.com/TheCrowCreature/v2rayExtractor/refs/heads/main/vless.html
+ 206/19921   1.03% 19891      6583  https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless
+ 114/13031   0.87%  6864      4932  https://raw.githubusercontent.com/liketolivefree/kobabi/main/sub_all.txt
 
 # ── Failed to fetch ──
-https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_bl.txt
+https://alley.serv00.net/1
+https://alley.serv00.net/2
