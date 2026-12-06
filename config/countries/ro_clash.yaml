@@ -75,16 +75,17 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇷🇴_2"
     type: vless
-    server: "193.26.115.75"
-    port: 443
-    uuid: "aec51c1d-4f3c-480f-82a7-34daad8361b5"
+    server: "13.143.137.15"
+    port: 31503
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "rdpbh.serv-vless.ru"
+    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg"
-      short-id: "60dd086656ec1388"
+      public-key: "m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs"
+      short-id: "baae652d789193fc"
     flow: "xtls-rprx-vision"
 
 proxy-groups:

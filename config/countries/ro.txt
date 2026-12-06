@@ -1,2 +1,2 @@
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=raw#%F0%9F%87%B7%F0%9F%87%B4
-vless://aec51c1d-4f3c-480f-82a7-34daad8361b5@193.26.115.75:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=rdpbh.serv-vless.ru&pbk=wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg&sid=60dd086656ec1388&type=tcp&headerType=none#%F0%9F%87%B7%F0%9F%87%B4
+vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31503?flow=xtls-rprx-vision&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs&sid=baae652d789193fc#%F0%9F%87%B7%F0%9F%87%B4

@@ -62,18 +62,20 @@ dns:
 proxies:
   - name: "🇨🇿_1"
     type: vless
-    server: "212.102.38.25"
-    port: 443
-    uuid: "b34a52cb-cd52-49a8-9362-b8e97c151d49"
+    server: "187.52.45.179"
+    port: 34812
+    uuid: "a449d403-11e5-4378-a215-b9b3c1c4e21d"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "udemy.com"
-    client-fingerprint: "chrome"
+    servername: "cz2.jetstoreapp.ru"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE"
-      short-id: "e90360ec7cc61b20"
-    flow: "xtls-rprx-vision"
+      public-key: "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU"
+      short-id: "8643513c64b7f35e"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "7acacc2cc9d3"
   - name: "🇨🇿_2"
     type: vless
     server: "187.52.45.179"
@@ -91,22 +93,6 @@ proxies:
     grpc-opts:
       grpc-service-name: "7acacc2cc9d3"
   - name: "🇨🇿_3"
-    type: vless
-    server: "187.52.45.179"
-    port: 34812
-    uuid: "a449d403-11e5-4378-a215-b9b3c1c4e21d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cz2.jetstoreapp.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU"
-      short-id: "8643513c64b7f35e"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "7acacc2cc9d3"
-  - name: "🇨🇿_4"
     type: vless
     server: "109.238.94.140"
     port: 8443
@@ -139,7 +125,6 @@ proxy-groups:
       - "🇨🇿_1"
       - "🇨🇿_2"
       - "🇨🇿_3"
-      - "🇨🇿_4"
 
 
   - name: "Load Balance"
@@ -151,7 +136,6 @@ proxy-groups:
       - "🇨🇿_1"
       - "🇨🇿_2"
       - "🇨🇿_3"
-      - "🇨🇿_4"
 
 rules:
   - MATCH,PROXY

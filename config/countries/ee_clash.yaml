@@ -87,17 +87,17 @@ proxies:
       short-id: "8bb8b79f1b956c75"
   - name: "🇪🇪_3"
     type: vless
-    server: "13.141.36.164"
+    server: "ee-tcp.h1.vpnprime.ru"
     port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "ea3933t.fi1.h1clayd.click"
+    servername: "4d4f0et.ee5.safetunn.shop"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
-      short-id: "8bb8b79f1b956c75"
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
   - name: "🇪🇪_4"
     type: vless
     server: "94.159.98.82"
@@ -109,6 +109,19 @@ proxies:
     servername: "94.159.98.82"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
+  - name: "🇪🇪_5"
+    type: vless
+    server: "984dfbt.ee3.hopnode.icu"
+    port: 443
+    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "984dfbt.ee3.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4"
+      short-id: "1d09b10dadc05748"
 
 proxy-groups:
   - name: "PROXY"
@@ -129,6 +142,7 @@ proxy-groups:
       - "🇪🇪_2"
       - "🇪🇪_3"
       - "🇪🇪_4"
+      - "🇪🇪_5"
 
 
   - name: "Load Balance"
@@ -141,6 +155,7 @@ proxy-groups:
       - "🇪🇪_2"
       - "🇪🇪_3"
       - "🇪🇪_4"
+      - "🇪🇪_5"
 
 rules:
   - MATCH,PROXY

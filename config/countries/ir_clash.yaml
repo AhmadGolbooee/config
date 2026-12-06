@@ -69,7 +69,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "v5p.sabermusic.ir"
-    client-fingerprint: "chrome"
   - name: "🇮🇷_2"
     type: vless
     server: "5.61.28.51"

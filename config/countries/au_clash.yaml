@@ -62,14 +62,18 @@ dns:
 proxies:
   - name: "🇦🇺_1"
     type: vless
-    server: "82.117.225.12"
+    server: "1cdc5at.es4.nodegate.club"
     port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "kuruish.org"
+    servername: "1cdc5at.es4.nodegate.club"
     client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA"
+      short-id: "d0507e0658fdb450"
+    flow: "xtls-rprx-vision"
   - name: "🇦🇺_2"
     type: vless
     server: "46.250.240.80"
@@ -83,6 +87,29 @@ proxies:
     reality-opts:
       public-key: "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE"
       short-id: "3611e663b53177f2"
+  - name: "🇦🇺_3"
+    type: vless
+    server: "ea22e7t.es4.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ea22e7t.es4.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8"
+      short-id: "efe2b02155fac1e4"
+  - name: "🇦🇺_4"
+    type: vless
+    server: "82.117.225.12"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
+    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: "PROXY"
@@ -101,6 +128,8 @@ proxy-groups:
     proxies:
       - "🇦🇺_1"
       - "🇦🇺_2"
+      - "🇦🇺_3"
+      - "🇦🇺_4"
 
 
   - name: "Load Balance"
@@ -111,6 +140,8 @@ proxy-groups:
     proxies:
       - "🇦🇺_1"
       - "🇦🇺_2"
+      - "🇦🇺_3"
+      - "🇦🇺_4"
 
 rules:
   - MATCH,PROXY

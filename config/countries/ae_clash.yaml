@@ -62,50 +62,17 @@ dns:
 proxies:
   - name: "🇦🇪_1"
     type: vless
-    server: "135.126.63.88"
-    port: 38812
-    uuid: "abf51bb0-d189-457f-b081-efc15a10a45d"
+    server: "93.77.191.33"
+    port: 8559
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "ae.jetstoreapp.ru"
+    servername: "www.apache.org"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk"
-      short-id: "caf16a472b63e11b"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "8b42df25bd3a"
-  - name: "🇦🇪_2"
-    type: vless
-    server: "135.126.63.88"
-    port: 38812
-    uuid: "a449d403-11e5-4378-a215-b9b3c1c4e21d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "ae.jetstoreapp.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk"
-      short-id: "caf16a472b63e11b"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "8b42df25bd3a"
-  - name: "🇦🇪_3"
-    type: vless
-    server: "144.31.130.140"
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "ae1.nfnpx.online"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo"
-      short-id: "eda3fdbedf69a6a3"
-    flow: "xtls-rprx-vision"
+      public-key: "Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q"
+      short-id: "56744993"
 
 proxy-groups:
   - name: "PROXY"
@@ -123,8 +90,6 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇦🇪_1"
-      - "🇦🇪_2"
-      - "🇦🇪_3"
 
 
   - name: "Load Balance"
@@ -134,8 +99,6 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇦🇪_1"
-      - "🇦🇪_2"
-      - "🇦🇪_3"
 
 rules:
   - MATCH,PROXY

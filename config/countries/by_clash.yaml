@@ -62,11 +62,25 @@ dns:
 proxies:
   - name: "🇧🇾_1"
     type: vless
+    server: "178.172.227.228"
+    port: 10444
+    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ads.x5.ru"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
+      short-id: "8debcf36f1cc69ff"
+    flow: "xtls-rprx-vision"
+  - name: "🇧🇾_2"
+    type: vless
     server: "178.172.227.124"
     port: 10443
     uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
     udp: true
-  - name: "🇧🇾_2"
+  - name: "🇧🇾_3"
     type: vless
     server: "178.172.227.124"
     port: 10444
@@ -75,12 +89,12 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "ads.x5.ru"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
       short-id: "8debcf36f1cc69ff"
     flow: "xtls-rprx-vision"
-  - name: "🇧🇾_3"
+  - name: "🇧🇾_4"
     type: vless
     server: "95.128.71.79"
     port: 10444
@@ -89,35 +103,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "ads.x5.ru"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
-      short-id: "8debcf36f1cc69ff"
-    flow: "xtls-rprx-vision"
-  - name: "🇧🇾_4"
-    type: vless
-    server: "by1.nfnpx.online"
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "by1.nfnpx.online"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8"
-      short-id: "9169314a19131b2f"
-    flow: "xtls-rprx-vision"
-  - name: "🇧🇾_5"
-    type: vless
-    server: "178.172.227.228"
-    port: 10444
-    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "ads.x5.ru"
-    client-fingerprint: "edge"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo"
       short-id: "8debcf36f1cc69ff"
@@ -142,7 +128,6 @@ proxy-groups:
       - "🇧🇾_2"
       - "🇧🇾_3"
       - "🇧🇾_4"
-      - "🇧🇾_5"
 
 
   - name: "Load Balance"
@@ -155,7 +140,6 @@ proxy-groups:
       - "🇧🇾_2"
       - "🇧🇾_3"
       - "🇧🇾_4"
-      - "🇧🇾_5"
 
 rules:
   - MATCH,PROXY

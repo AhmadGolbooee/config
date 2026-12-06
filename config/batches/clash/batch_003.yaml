@@ -1,0 +1,3569 @@
+name: "Standard"
+mixed-port: 7890
+socks-port: 7891
+port: 7892
+allow-lan: true
+bind-address: '*'
+mode: global
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+external-ui: ui
+secret: ""
+unified-delay: true
+tcp-concurrent: true
+global-client-fingerprint: chrome
+find-process-mode: strict
+keep-alive-interval: 15
+
+fragment:
+  enable: true
+  size: "5-40"
+  sleep: "1-2"
+
+ttl: 5
+
+profile:
+  store-selected: true
+  store-fake-ip: false
+
+dns:
+  enable: true
+  ipv6: false
+  listen: 0.0.0.0:5353
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - '*.local'
+    - '*.lan'
+    - '*.localhost'
+    - '+.stun.*.*'
+    - '+.stun.*.*.*'
+    - 'time.*'
+    - 'time.*.com'
+    - 'connectivitycheck.gstatic.com'
+    - 'detectportal.firefox.com'
+    - 'captive.apple.com'
+    - 'www.msftncsi.com'
+    - 'cp.cloudflare.com'
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 1.0.0.1
+    - 8.8.8.8
+    - 8.8.4.4
+    - 9.9.9.9
+    - 149.112.112.112
+    - 208.67.222.222
+    - 208.67.220.220
+
+proxies:
+  - name: "@DeltaKroneckerGithub_129"
+    type: vless
+    server: "134.195.199.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_351"
+    type: vless
+    server: "v.bitfabric.cam"
+    port: 443
+    uuid: "cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "t3_lYwAzOxawbJchuplGhZ0rrVHWdZ7WL9I6rtdrj2Q"
+      short-id: "eec1b070"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_943"
+    type: vless
+    server: "86.54.28.75"
+    port: 443
+    uuid: "44ae52b9-76fc-444d-8e43-186b4384b80a"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU"
+      short-id: "1d86d17709852910"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_216"
+    type: vless
+    server: "platform109.golnamakcert.top"
+    port: 80
+    uuid: "e13cf851-b4fd-413b-8d49-146e6eb8e5d4"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/platform109"
+      headers:
+        Host: "['platform109.halalkhor.info']"
+  - name: "@DeltaKroneckerGithub_888"
+    type: vless
+    server: "5.75.195.83"
+    port: 56879
+    uuid: "df8a5da6-e6e0-4f7d-bafc-b9e4962a722b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev"
+  - name: "@DeltaKroneckerGithub_466"
+    type: vless
+    server: "free-amsterdam-node-1.cloudwidecdn.com"
+    port: 443
+    uuid: "44ae52b9-76fc-444d-8e43-186b4384b80a"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU"
+      short-id: "1d86d17709852910"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_120"
+    type: vless
+    server: "104.18.32.47"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_1453"
+    type: vless
+    server: "144.225.6.25"
+    port: 443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2n5.11676767.xyz"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/doujin/channels/cb"
+      headers:
+        Host: "v2n5.11676767.xyz"
+  - name: "@DeltaKroneckerGithub_434"
+    type: vless
+    server: "xray2-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "89f7b43c-454e-4b92-b27d-dd9836fad9c8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1508"
+    type: vless
+    server: "172.66.47.45"
+    port: 443
+    uuid: "e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ezaccess-project-f62c30.pages.dev"
+    network: ws
+    ws-opts:
+      path: "/eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0"
+      headers:
+        Host: "ezaccess-project-f62c30.pages.dev"
+  - name: "@DeltaKroneckerGithub_1682"
+    type: vless
+    server: "lesson7.schoolpizorbz.xyz"
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "lesson7.schoolpizorbz.xyz"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE"
+      short-id: "2e3656d5425ca623"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_926"
+    type: vless
+    server: "47.251.108.158"
+    port: 443
+    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
+      short-id: "896f52ba2cfca903"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1158"
+    type: vless
+    server: "23.166.88.229"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_75"
+    type: vless
+    server: "159.89.87.21"
+    port: 28190
+    uuid: "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "aws.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1760"
+    type: vless
+    server: "85d9e9g.pl17.hopnode.icu"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "85d9e9g.pl17.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w"
+      short-id: "5cbfeb6eeec6c9d0"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "df97e0be0d84"
+  - name: "@DeltaKroneckerGithub_607"
+    type: vless
+    server: "platform128.golnamakcert.top"
+    port: 80
+    uuid: "e13cf851-b4fd-413b-8d49-146e6eb8e5d4"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/platform128"
+      headers:
+        Host: "platform128.halalkhor.info"
+  - name: "@DeltaKroneckerGithub_967"
+    type: vless
+    server: "188.114.97.3"
+    port: 2052
+    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/rain1226"
+      headers:
+        Host: "eu02.123450908.xyz"
+  - name: "@DeltaKroneckerGithub_1270"
+    type: vless
+    server: "rezblheru5ds.8cznx9eeukls.workers.dev"
+    port: 443
+    uuid: "50414e45-4c5f-5a45-5553-3491f38fc8f6"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "rezblheru5ds.8cznx9eeukls.workers.dev"
+    network: ws
+    ws-opts:
+      path: "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0fp=unsafe"
+      headers:
+        Host: "rezblheru5ds.8cznx9eeukls.workers.dev"
+  - name: "@DeltaKroneckerGithub_261"
+    type: vless
+    server: "194.58.33.220"
+    port: 443
+    uuid: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "eeeccc.ttttlefjljl.xyz"
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "eeeccc.ttttlefjljl.xyz"
+  - name: "@DeltaKroneckerGithub_980"
+    type: vless
+    server: "104.21.68.62"
+    port: 443
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cdn.plumstatic.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "cdn.plumstatic.com"
+  - name: "@DeltaKroneckerGithub_947"
+    type: vless
+    server: "216.106.185.158"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
+    client-fingerprint: "chrome"
+  - name: "@DeltaKroneckerGithub_1667"
+    type: vless
+    server: "cdn3.bpcdn.cc"
+    port: 443
+    uuid: "2c366360-0333-4738-9423-6d5b378e3594"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "eeeccc.tkgogocsgo.top"
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "eeeccc.tkgogocsgo.top"
+  - name: "@DeltaKroneckerGithub_973"
+    type: vless
+    server: "172.67.156.147"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1582"
+    type: vless
+    server: "render.com"
+    port: 2095
+    uuid: "ed809ef1-338d-4355-b9e8-2de0e522202f"
+    udp: true
+    network: httpupgrade
+    httpupgrade-opts:
+      path: "/"
+      host: "xn--alspeedtest.net.onlinewebsite24.ir"
+  - name: "@DeltaKroneckerGithub_341"
+    type: vless
+    server: "104.18.19.2"
+    port: 2087
+    uuid: "40af9131-d540-448a-bc56-5bba147a1dc3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxy-34l.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxy-34l.pages.dev"
+  - name: "@DeltaKroneckerGithub_1441"
+    type: vless
+    server: "45.86.158.103"
+    port: 443
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "aa4de5t.se-p1.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU"
+      short-id: "227f99523234d6c5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_707"
+    type: vless
+    server: "57.129.132.223"
+    port: 80
+    uuid: "dbb78c94-9f87-4d7d-b945-2000b60352fd"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "---@V2ray_confiig"
+  - name: "@DeltaKroneckerGithub_1550"
+    type: vless
+    server: "136.0.254.132"
+    port: 443
+    uuid: "0926cac2-cdb1-405a-9454-796585658a24"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxytunnel-8u4.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxytunnel-8u4.pages.dev"
+  - name: "@DeltaKroneckerGithub_1424"
+    type: vless
+    server: "62.106.70.68"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1474"
+    type: vless
+    server: "vde.b.qaz.it.com"
+    port: 9543
+    uuid: "8c0690fc-6fc2-45fd-b41d-60ec999eb70f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "storage.yandexcloud.net"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
+      short-id: "123abcdf"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1427"
+    type: vless
+    server: "6d0d3ct.se5.h1clayd.shop"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
+  - name: "@DeltaKroneckerGithub_1421"
+    type: vless
+    server: "drive-spain.peregrine-sub.net"
+    port: 25661
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "drive-spain.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4"
+      short-id: "515609a16c7e755d"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_383"
+    type: vless
+    server: "64.177.66.9"
+    port: 8443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "vp7.1145678.xyz"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_553"
+    type: vless
+    server: "510.150333.xyz"
+    port: 21002
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "d9a6b52e98121db2"
+  - name: "@DeltaKroneckerGithub_512"
+    type: vless
+    server: "104.17.50.227"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1091"
+    type: vless
+    server: "d0c101t.nl28.nodegate.club"
+    port: 443
+    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "d0c101t.nl28.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw"
+      short-id: "a15a44d6eaab6cab"
+  - name: "@DeltaKroneckerGithub_664"
+    type: vless
+    server: "xray2-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "a3d69868-9dfd-45fa-b278-d52f5c863a21"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_747"
+    type: vless
+    server: "38.107.236.166"
+    port: 8443
+    uuid: "e3e51680-b29b-453b-b5bc-53989694db5e"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "3h-unitedstates3.09vpn.com"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "@DeltaKroneckerGithub_1561"
+    type: vless
+    server: "103.106.229.177"
+    port: 21001
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "a51c3ccb2320024a"
+  - name: "@DeltaKroneckerGithub_1068"
+    type: vless
+    server: "196.198.111.229"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6b128932-v4.cervantes.org.uk"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_927"
+    type: vless
+    server: "91.107.169.224"
+    port: 2083
+    uuid: "7be42a07-169b-4397-9692-3ec545413563"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kala.taghvimtime.ir"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "kala.taghvimtime.ir"
+  - name: "@DeltaKroneckerGithub_165"
+    type: vless
+    server: "ea22e7t.es4.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ea22e7t.es4.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8"
+      short-id: "efe2b02155fac1e4"
+  - name: "@DeltaKroneckerGithub_1333"
+    type: vless
+    server: "193.188.21.253"
+    port: 14430
+    uuid: "57f7772d-f5d6-4d8f-992d-5fa5e0d6da55"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "193.188.21.253"
+  - name: "@DeltaKroneckerGithub_1234"
+    type: vless
+    server: "assets2.plumstatic.com"
+    port: 443
+    uuid: "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "assets2.plumstatic.com"
+    network: ws
+    ws-opts:
+      path: "/ws"
+  - name: "@DeltaKroneckerGithub_522"
+    type: vless
+    server: "196.199.122.3"
+    port: 25661
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "drive-spain.peregrine-sub.net"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4"
+      short-id: "515609a16c7e755d"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_865"
+    type: vless
+    server: "104.19.32.213"
+    port: 2096
+    uuid: "0926cac2-cdb1-405a-9454-796585658a24"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxytunnel-7dc.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxytunnel-7dc.pages.dev"
+  - name: "@DeltaKroneckerGithub_410"
+    type: vless
+    server: "95.130.84.36"
+    port: 8443
+    uuid: "8d42d29a-ed53-4684-a9ff-6b33826149de"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "aio.eth0.dpdns.org"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/aioproxybot/94.23.144.99-2053"
+      headers:
+        Host: "aio.eth0.dpdns.org"
+  - name: "@DeltaKroneckerGithub_1345"
+    type: vless
+    server: "144.31.171.1"
+    port: 443
+    uuid: "c23c9520-ae93-4380-8328-921fd7bedc5f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "pl2.omgcloud.ru"
+    client-fingerprint: "edge"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "@DeltaKroneckerGithub_1611"
+    type: vless
+    server: "ip13.shabkhosh.sbs"
+    port: 443
+    uuid: "49e72868-abfd-4557-b474-6777853a9c8d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "wallwebb33p08.wallwebvycxcl.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "wallwebb33p08.wallwebvycxcl.workers.dev"
+  - name: "@DeltaKroneckerGithub_1505"
+    type: vless
+    server: "94.159.98.82"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "94.159.98.82"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1439"
+    type: vless
+    server: "104.27.0.1"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1467"
+    type: vless
+    server: "51.38.71.147"
+    port: 443
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "uk1.connectsuite.org"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/cdn-cgi/ws"
+      headers:
+        Host: "uk1.connectsuite.org"
+  - name: "@DeltaKroneckerGithub_695"
+    type: vless
+    server: "OV-Germany1.09vpn.com"
+    port: 80
+    uuid: "7d74eae4-8a06-4306-a923-ad686f30bf26"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "@DeltaKroneckerGithub_764"
+    type: vless
+    server: "ddddd.666866666.xyz"
+    port: 443
+    uuid: "33275620-4a54-4c21-b7e2-4297f07ee92d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ddddd.666866666.xyz"
+    client-fingerprint: "chrome"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "WOFNSzCcoVH9g5t0EwoIXDVs"
+  - name: "@DeltaKroneckerGithub_1169"
+    type: vless
+    server: "195.206.235.202"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "4935e4t.de25.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw"
+      short-id: "6976d670818644cc"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_302"
+    type: vless
+    server: "104.19.48.107"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_177"
+    type: vless
+    server: "172.64.155.209"
+    port: 443
+    uuid: "64726966-0000-4000-8000-740000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+    network: ws
+    ws-opts:
+      path: "/drift"
+      headers:
+        Host: "parsa-panel-dy55x.railway1385-2a46.workers.dev"
+  - name: "@DeltaKroneckerGithub_933"
+    type: vless
+    server: "ul-mexico1.09vpn.com"
+    port: 8443
+    uuid: "a6d20e79-d326-42c1-bc20-f4cecc6dc42d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ul-mexico1.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ul-mexico1.09vpn.com"
+  - name: "@DeltaKroneckerGithub_407"
+    type: vless
+    server: "172.66.44.78"
+    port: 443
+    uuid: "0d5a2112-789f-4755-88e6-61a1a8f8067b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "14F7F5f0.mRBL69BlaCK.paGES.DeV"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/I0IHonn0TGa2xaOO?ed"
+      headers:
+        Host: "14f7f5F0.MRBL69bLaCk.PagEs.dev"
+  - name: "@DeltaKroneckerGithub_1603"
+    type: vless
+    server: "6d3546t.us15.safetunn.shop"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6d3546t.us15.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "nbm7rRgzblmF7xJyGKx45V2yvADXgMZhIxxus-P1nS0"
+      short-id: "b6dc53ec6a889fa6"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "@DeltaKroneckerGithub_794"
+    type: vless
+    server: "104.17.50.53"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_551"
+    type: vless
+    server: "104.17.47.58"
+    port: 443
+    uuid: "386d67dc-bf88-49fd-a570-301cbb013a33"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "9t94roac1ew8n93sdrq.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560"
+      headers:
+        Host: "9t94roac1ew8n93sdrq.pages.dev"
+  - name: "@DeltaKroneckerGithub_1497"
+    type: vless
+    server: "mirror.plumstatic.com"
+    port: 443
+    uuid: "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "mirror.plumstatic.com"
+    network: ws
+    ws-opts:
+      path: "/ws"
+  - name: "@DeltaKroneckerGithub_984"
+    type: vless
+    server: "3h-unitedstates3.09vpn.com"
+    port: 8443
+    uuid: "48572af1-d091-457b-a86e-4a457e99927f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "3h-unitedstates3.09vpn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-unitedstates3.09vpn.com"
+  - name: "@DeltaKroneckerGithub_657"
+    type: vless
+    server: "ee-tcp.h1.vpnprime.ru"
+    port: 443
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "4d4f0et.ee5.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
+  - name: "@DeltaKroneckerGithub_870"
+    type: vless
+    server: "46.29.251.47"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a8083et.de21.nodegate.club"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM"
+      short-id: "39496c3904d5ab31"
+  - name: "@DeltaKroneckerGithub_1130"
+    type: vless
+    server: "104.16.10.22"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1725"
+    type: vless
+    server: "5.61.28.51"
+    port: 443
+    uuid: "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v5p.sabermusic.ir"
+  - name: "@DeltaKroneckerGithub_349"
+    type: vless
+    server: "57.131.38.163"
+    port: 2053
+    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI"
+      short-id: "26add55edd7d1e11"
+  - name: "@DeltaKroneckerGithub_281"
+    type: vless
+    server: "172.105.241.119"
+    port: 1916
+    uuid: "3fd1868a-a3bb-4eab-a878-2c344bc86810"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev"
+  - name: "@DeltaKroneckerGithub_963"
+    type: vless
+    server: "57.129.130.10"
+    port: 52014
+    uuid: "bca740c6-6704-48ba-99da-7d7a31768d73"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev"
+  - name: "@DeltaKroneckerGithub_250"
+    type: vless
+    server: "104.21.33.59"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1039"
+    type: vless
+    server: "2.27.122.255"
+    port: 443
+    uuid: "e307f400-d65e-4afd-bfe2-9a54deca5678"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "sun9-37.userapi.com"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg"
+      short-id: "d52d3ecf49447c2a"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_777"
+    type: vless
+    server: "31.57.108.24"
+    port: 1001
+    uuid: "6d30a848-42f9-4ae3-acf8-794aacb685cc"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "app.stiga.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "HJyqV1zGKZdejNpPvIy_3C3fB7OcVbynjk76p6tuNwg"
+      short-id: "e7f0663d899bb67f"
+  - name: "@DeltaKroneckerGithub_912"
+    type: vless
+    server: "172.64.149.1"
+    port: 443
+    uuid: "5dc15e15-f285-4a9d-959b-0e4fbdd77b63"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "powered-by-surena.configfarsi695fcfe8a2e58.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "powered-by-surena.configfarsi695fcfe8a2e58.workers.dev"
+  - name: "@DeltaKroneckerGithub_43"
+    type: vless
+    server: "104.18.47.140"
+    port: 2096
+    uuid: "341832cc-ba98-425b-8225-b3db621a0da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "rainfall0705.cc.cd"
+    client-fingerprint: "edge"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "rainfall0705.cc.cd"
+  - name: "@DeltaKroneckerGithub_1101"
+    type: vless
+    server: "193.233.199.233"
+    port: 8443
+    uuid: "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "gateway.icloud.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M"
+      short-id: "5f72ca3cb6ccd3f7"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_293"
+    type: vless
+    server: "audio.plumstatic.com"
+    port: 443
+    uuid: "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "audio.plumstatic.com"
+    network: ws
+    ws-opts:
+      path: "/ws"
+  - name: "@DeltaKroneckerGithub_308"
+    type: vless
+    server: "154.31.112.237"
+    port: 26418
+    uuid: "6e2d24ab-a0c7-4913-88f3-34d4ef83adc2"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev"
+  - name: "@DeltaKroneckerGithub_634"
+    type: vless
+    server: "103.163.24.22"
+    port: 56026
+    uuid: "a1f0cbb8-c74a-4c27-b881-7b14d96aece1"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls"
+      short-id: "99676967e6867063"
+  - name: "@DeltaKroneckerGithub_1146"
+    type: vless
+    server: "201.58.142.38"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "16b245t.us15.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc"
+      short-id: "3cf39a81d92c6ad4"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_816"
+    type: vless
+    server: "104.26.14.111"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "site.check-looks.space"
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_896"
+    type: vless
+    server: "62.210.91.10"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fuck.rkn"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_357"
+    type: vless
+    server: "sc-thenetherlands2.09vpn.com"
+    port: 8443
+    uuid: "e73df646-1f62-41bf-8c50-653497d603d0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "sc-thenetherlands2.09vpn.com"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "sc-thenetherlands2.09vpn.com"
+  - name: "@DeltaKroneckerGithub_604"
+    type: vless
+    server: "191.217.215.228"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "191.217.215.228"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1579"
+    type: vless
+    server: "185.71.216.94"
+    port: 2092
+    uuid: "ca21222b-caf1-4418-b404-345ea713daa4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI"
+      short-id: "716b7eba38125f3a"
+    flow: "xtls-rprx-vision-udp443"
+  - name: "@DeltaKroneckerGithub_1240"
+    type: vless
+    server: "170.114.46.6"
+    port: 80
+    uuid: "674a9b19-5c04-4041-a453-135d41eb8aae"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/@Mr_crazy_Heart_Hacker"
+      headers:
+        Host: "lk-free.crazyhearthacker.store"
+  - name: "@DeltaKroneckerGithub_703"
+    type: vless
+    server: "172.64.145.94"
+    port: 443
+    uuid: "5dc15e15-f285-4a9d-959b-0e4fbdd77b63"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "powered-by-surena.configfarsi695fd01a94fe7.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "powered-by-surena.configfarsi695fd01a94fe7.workers.dev"
+  - name: "@DeltaKroneckerGithub_655"
+    type: vless
+    server: "104.17.138.73"
+    port: 2096
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "alphefedo7865.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "alphefedo7865.pages.dev"
+  - name: "@DeltaKroneckerGithub_235"
+    type: vless
+    server: "79.182.39.135"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "@DeltaKroneckerGithub_1150"
+    type: vless
+    server: "meno-vmrb.mobi-h9b3uq.workers.dev"
+    port: 443
+    uuid: "e6de38f0-9355-4a86-ac71-078919253448"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "meno-vmrb.mobi-h9b3uq.workers.dev"
+    client-fingerprint: "ios"
+    network: ws
+    ws-opts:
+      path: "/stream/DEVCOP/078919253448?ed=2048"
+      headers:
+        Host: "meno-vmrb.mobi-h9b3uq.workers.dev"
+  - name: "@DeltaKroneckerGithub_499"
+    type: vless
+    server: "177.202.65.183"
+    port: 8443
+    uuid: "96c05d38-f509-4968-8970-4a11918983ec"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw"
+      short-id: ""
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "api"
+  - name: "@DeltaKroneckerGithub_290"
+    type: vless
+    server: "51.158.206.34"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_488"
+    type: vless
+    server: "172.105.241.119"
+    port: 1916
+    uuid: "50b0b78d-dab1-4952-9388-9143849e0766"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev"
+  - name: "@DeltaKroneckerGithub_1038"
+    type: vless
+    server: "201.58.139.197"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  - name: "@DeltaKroneckerGithub_677"
+    type: vless
+    server: "93.123.101.198"
+    port: 443
+    uuid: "a346c521-7a7f-452b-9356-a4893feb5982"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "de14-r.bankai.party"
+    reality-opts:
+      public-key: "FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_143"
+    type: vless
+    server: "153.56.229.218"
+    port: 443
+    uuid: "26843758-24de-4f76-b5d0-624038e353c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "71b840t.de7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE"
+      short-id: "e572b6579ea525d4"
+  - name: "@DeltaKroneckerGithub_1227"
+    type: vless
+    server: "104.18.0.1"
+    port: 2052
+    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/rain1226"
+      headers:
+        Host: "eu02.123450908.xyz"
+  - name: "@DeltaKroneckerGithub_1095"
+    type: vless
+    server: "16b245t.us15.safetunn.shop"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "16b245t.us15.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc"
+      short-id: "3cf39a81d92c6ad4"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_296"
+    type: vless
+    server: "196.242.3.5"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ea22e7t.es4.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8"
+      short-id: "efe2b02155fac1e4"
+  - name: "@DeltaKroneckerGithub_354"
+    type: vless
+    server: "104.19.9.47"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1081"
+    type: vless
+    server: "172.64.152.19"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_524"
+    type: vless
+    server: "45.153.245.181"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_392"
+    type: vless
+    server: "104.16.183.101"
+    port: 2087
+    uuid: "dbbed131-4ae8-4297-a102-438a2e19b0d9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ghzo7q51sn2b5e2i1670v7dmx.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560"
+      headers:
+        Host: "ghzo7q51sn2b5e2i1670v7dmx.pages.dev"
+  - name: "@DeltaKroneckerGithub_385"
+    type: vless
+    server: "144.31.171.20"
+    port: 443
+    uuid: "743064d5-f1d6-4c04-bc2d-280eb047a750"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "pl2.omgcloud.ru"
+    client-fingerprint: "chrome"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "@DeltaKroneckerGithub_559"
+    type: vless
+    server: "132.243.167.204"
+    port: 8443
+    uuid: "96c05d38-f509-4968-8970-4a11918983ec"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "chatgpt.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks"
+      short-id: ""
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "api"
+  - name: "@DeltaKroneckerGithub_1532"
+    type: vless
+    server: "ov-canada1.09vpn.com"
+    port: 8443
+    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ov-canada1.09vpn.com"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "@DeltaKroneckerGithub_504"
+    type: vless
+    server: "217.154.38.127"
+    port: 443
+    uuid: "eaeb11df-db7e-48e1-8083-2f8550cca695"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo"
+      short-id: "4a1fc9b79d8314d4"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1190"
+    type: vless
+    server: "0ec80ag.se-p1.hopnode.icu"
+    port: 443
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "0ec80ag.se-p1.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8"
+      short-id: "95f0026670f74aee"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "cc7ad600b3af"
+  - name: "@DeltaKroneckerGithub_287"
+    type: vless
+    server: "164.37.224.194"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ad7f4bt.nl22.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "0WI-JHv-w7QxFZiE051S08_UG-vagSDV_zED2P7kSxw"
+      short-id: "7269caa4e50e3d58"
+  - name: "@DeltaKroneckerGithub_73"
+    type: vless
+    server: "55661dt.nl9.hopnode.icu"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "55661dt.nl9.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "@DeltaKroneckerGithub_1699"
+    type: vless
+    server: "104.17.0.5"
+    port: 443
+    uuid: "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ssj-wkg.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ssj-wkg.pages.dev"
+  - name: "@DeltaKroneckerGithub_266"
+    type: vless
+    server: "48.103.230.70"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "df1fa7t.fi25.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4"
+      short-id: "371542a1abe2b9f7"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_772"
+    type: vless
+    server: "23.227.38.45"
+    port: 443
+    uuid: "2c366360-0333-4738-9423-6d5b378e3594"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "uua01.gg9901.uk"
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "uua01.gg9901.uk"
+  - name: "@DeltaKroneckerGithub_1080"
+    type: vless
+    server: "178.172.227.124"
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    udp: true
+  - name: "@DeltaKroneckerGithub_935"
+    type: vless
+    server: "109.238.94.140"
+    port: 8443
+    uuid: "4fa0ca1b-0742-419d-8fd2-3f698e06b206"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "w-mebel.pro"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY"
+      short-id: "05f4f85fdc6c1379"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_599"
+    type: vless
+    server: "23.227.38.142"
+    port: 443
+    uuid: "2c366360-0333-4738-9423-6d5b378e3594"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "uua01.gg9901.uk"
+    network: ws
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "uua01.gg9901.uk"
+  - name: "@DeltaKroneckerGithub_1675"
+    type: vless
+    server: "45.153.245.217"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_315"
+    type: vless
+    server: "8.210.92.38"
+    port: 443
+    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.ebay.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
+      short-id: "d78318845237d9a9"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1050"
+    type: vless
+    server: "152.69.199.75"
+    port: 443
+    uuid: "40af9131-d540-448a-bc56-5bba147a1dc3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxy-1cu.pages.dev"
+    client-fingerprint: "android"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxy-1cu.pages.dev"
+  - name: "@DeltaKroneckerGithub_1627"
+    type: vless
+    server: "c2a3fcg.de27.hopnode.icu"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "c2a3fcg.de27.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s"
+      short-id: "54a479e84023e8c0"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "7b9452553f64"
+  - name: "@DeltaKroneckerGithub_36"
+    type: vless
+    server: "13.140.74.242"
+    port: 443
+    uuid: "06a5afa1-2bbc-a5d1-1770-becd1089c636"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xray-dmr3b3hy-calm-maple-7.cloady.io"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/0175469f14317d82"
+      headers:
+        Host: "xray-dmr3b3hy-calm-maple-7.cloady.io"
+  - name: "@DeltaKroneckerGithub_1463"
+    type: vless
+    server: "185.71.216.94"
+    port: 2091
+    uuid: "c4d6567e-c46e-410f-95ab-ac3a61e030f3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k"
+      short-id: "08a4b1f473932632"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_726"
+    type: vless
+    server: "114d31t.nl22.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "114d31t.nl22.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "-2jkLw8uM8Nw3L4yHz-dWy_Bw91zUVX4XkH0uzV6M0k"
+      short-id: "d9add3056687e26c"
+  - name: "@DeltaKroneckerGithub_1269"
+    type: vless
+    server: "no.amplik.net"
+    port: 8443
+    uuid: "702d73b6-db80-436b-bd7f-69c820b24089"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "no.amplik.net"
+    client-fingerprint: "firefox"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "@DeltaKroneckerGithub_936"
+    type: vless
+    server: "proxyip.jp.cmliussss.net"
+    port: 443
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "vp10.pages.dev"
+    network: ws
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "vp10.pages.dev"
+  - name: "@DeltaKroneckerGithub_1456"
+    type: vless
+    server: "172.66.0.1"
+    port: 443
+    uuid: "d4733e5a-5850-4523-942e-f28f82ebf4a9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "party-5cn.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
+      headers:
+        Host: "party-5cn.pages.dev"
+  - name: "@DeltaKroneckerGithub_391"
+    type: vless
+    server: "177.3.216.57"
+    port: 443
+    uuid: "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "tradingview.com"
+    reality-opts:
+      public-key: "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38"
+      short-id: "8f3c6e2a1b5d4f09"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_439"
+    type: vless
+    server: "xray1-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "094b1f17-49e6-43a2-a5ee-414dac3c0bb6"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_783"
+    type: vless
+    server: "38.107.236.166"
+    port: 8443
+    uuid: "48572af1-d091-457b-a86e-4a457e99927f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "3h-unitedstates3.09vpn.com"
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "3h-unitedstates3.09vpn.com"
+  - name: "@DeltaKroneckerGithub_1170"
+    type: vless
+    server: "162.159.140.245"
+    port: 2052
+    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/rain1226"
+      headers:
+        Host: "eu02.123450908.xyz"
+  - name: "@DeltaKroneckerGithub_768"
+    type: vless
+    server: "13.141.37.245"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "717252g.nl8.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
+      short-id: "d3bd772514c87d28"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "204adda7e3da"
+  - name: "@DeltaKroneckerGithub_1383"
+    type: vless
+    server: "191.217.215.228"
+    port: 2096
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "st3b6e5.rumedia-cdn.com"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/cdn/v3/live"
+      headers:
+        Host: "st3b6e5.rumedia-cdn.com"
+  - name: "@DeltaKroneckerGithub_820"
+    type: vless
+    server: "198.247.127.131"
+    port: 443
+    uuid: "59548d2d-5d7c-4328-aa81-0d5614da0c1b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "addons.mozilla.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_782"
+    type: vless
+    server: "201.8.64.253"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "717252g.nl8.h1clayd.click"
+    reality-opts:
+      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
+      short-id: "d3bd772514c87d28"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "204adda7e3da"
+  - name: "@DeltaKroneckerGithub_1223"
+    type: vless
+    server: "a7dc6bg.pl2.safetunn.shop"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a7dc6bg.pl2.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U"
+      short-id: "2e09998233273745"
+  - name: "@DeltaKroneckerGithub_474"
+    type: vless
+    server: "156.226.168.221"
+    port: 35193
+    uuid: "35cbae61-ee10-4cb9-abb8-4950b35e9851"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE"
+      short-id: "e8daed2d"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1174"
+    type: vless
+    server: "104.21.28.121"
+    port: 443
+    uuid: "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "3.66-02.kdns.fr"
+    client-fingerprint: "firefox"
+    network: httpupgrade
+    httpupgrade-opts:
+      path: "/75ORQgNr6jZIslIsSj"
+      host: "3.66-02.kdns.fr"
+  - name: "@DeltaKroneckerGithub_1009"
+    type: vless
+    server: "217.60.147.54"
+    port: 443
+    uuid: "c92f130b-7679-49eb-9473-8b6fea5dd0cf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "217.60.147.54"
+    client-fingerprint: "edge"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "@DeltaKroneckerGithub_1046"
+    type: vless
+    server: "208.69.78.217"
+    port: 2053
+    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU"
+      short-id: "e5bf7369f94cab43"
+  - name: "@DeltaKroneckerGithub_610"
+    type: vless
+    server: "9.247.23.209"
+    port: 443
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "mother-earth.fyi"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_76"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "75af387f-99c5-47a8-9f1b-1eb9703a5707"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/pro"
+      headers:
+        Host: "d3ovxdam53bl8f.cloudfront.net"
+  - name: "@DeltaKroneckerGithub_1719"
+    type: vless
+    server: "152.228.162.19"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "152.228.162.19"
+  - name: "@DeltaKroneckerGithub_1374"
+    type: vless
+    server: "104.26.13.54"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_810"
+    type: vless
+    server: "163.172.214.188"
+    port: 80
+    uuid: "40cc9b52-25b8-4cd5-8b45-715ae26e6baf"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "sc-thenetherlands1.09vpn.com"
+  - name: "@DeltaKroneckerGithub_520"
+    type: vless
+    server: "files2.plumstatic.com"
+    port: 443
+    uuid: "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "files2.plumstatic.com"
+    network: ws
+    ws-opts:
+      path: "/ws"
+  - name: "@DeltaKroneckerGithub_1729"
+    type: vless
+    server: "92.243.74.23"
+    port: 443
+    uuid: "9522779f-3a9c-4c19-a9ab-9411b16422ab"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "gm4.omgcloud.ru"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1021"
+    type: vless
+    server: "37.221.76.117"
+    port: 2091
+    uuid: "c4d6567e-c46e-410f-95ab-ac3a61e030f3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k"
+      short-id: "08a4b1f473932632"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_588"
+    type: vless
+    server: "47.77.239.41"
+    port: 443
+    uuid: "cb42c4e1-bf58-4236-b2ca-80683b1f2562"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "47.77.239.41"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1044"
+    type: vless
+    server: "93.77.191.33"
+    port: 8559
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apache.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q"
+      short-id: "56744993"
+  - name: "@DeltaKroneckerGithub_834"
+    type: vless
+    server: "82.118.16.189"
+    port: 443
+    uuid: "29f178f7-f96f-46ba-8fc0-bbcd690ba788"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4"
+      short-id: "1e9a49dd374c1191"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1619"
+    type: vless
+    server: "164.37.224.230"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "961ec0g.nl13.h1clayd.click"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA"
+      short-id: "6d289ff0f47c0aac"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "7d5abcd7d8a1"
+  - name: "@DeltaKroneckerGithub_637"
+    type: vless
+    server: "87.239.135.46"
+    port: 443
+    uuid: "85a0a06f-b564-48b5-a4c4-cba2f9617486"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "pl2.xt-game.top"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1568"
+    type: vless
+    server: "5.34.178.120"
+    port: 443
+    uuid: "23b848b7-93e5-4d96-b36d-ed704912e5b7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw"
+      short-id: "e16bbf1a5bee2321"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1332"
+    type: vless
+    server: "195.206.235.200"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "@DeltaKroneckerGithub_538"
+    type: vless
+    server: "45.86.61.133"
+    port: 443
+    uuid: "e2f3ddd0-10f1-421f-b684-4c943986da65"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "deepl.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs"
+      short-id: "15affa0af66dfc79"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1246"
+    type: vless
+    server: "3.253.19.74"
+    port: 443
+    uuid: "fad6c240-14d0-47ce-9264-21c5f18689c1"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.amazon.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_875"
+    type: vless
+    server: "13.143.137.15"
+    port: 31001
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc"
+      short-id: "5bc6cbb663c9561d"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_563"
+    type: vless
+    server: "57.129.130.34"
+    port: 52014
+    uuid: "dbd6583b-cea2-4c81-8da7-d4a62108edbe"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
+  - name: "@DeltaKroneckerGithub_467"
+    type: vless
+    server: "104.17.210.74"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_92"
+    type: vless
+    server: "ov-germany1.09vpn.com"
+    port: 80
+    uuid: "3cfa0d9b-6279-4b73-8533-09ad84e49c80"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "/?Telegram---@VPsave---@VPsave---@VPsave---@VPsave"
+  - name: "@DeltaKroneckerGithub_1300"
+    type: vless
+    server: "xray2-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "ca95a382-3e46-4a18-9fe1-ee3650b87e6b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_41"
+    type: vless
+    server: "196.240.125.20"
+    port: 8443
+    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "api-v1-6b10251e.vmagnum.win"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_507"
+    type: vless
+    server: "lists.soloramtin.cyou"
+    port: 443
+    uuid: "67eb6b17-7797-4ded-bf52-423c4c5f6cbd"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.foxsports.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
+      short-id: "91af08b1ce1f"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1323"
+    type: vless
+    server: "150.95.109.109"
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    udp: true
+  - name: "@DeltaKroneckerGithub_8"
+    type: vless
+    server: "104.20.19.236"
+    port: 443
+    uuid: "22424ee2-6fe3-42ca-9749-6d4c5a8acc82"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "tn1r.eu.cc"
+    network: ws
+    ws-opts:
+      path: "/id-pusat"
+      headers:
+        Host: "tn1r.eu.cc"
+  - name: "@DeltaKroneckerGithub_1244"
+    type: vless
+    server: "85.192.63.155"
+    port: 443
+    uuid: "bce0bca0-e75a-466c-b660-911a0f656586"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "e8024et.de34.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc"
+      short-id: "c161c7fe4fbaa196"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_832"
+    type: vless
+    server: "216.167.96.231"
+    port: 40410
+    uuid: "0ef50eb6-5115-4809-8092-ae42e254aa83"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "explore.amd.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw"
+      short-id: "d24288ca"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1634"
+    type: vless
+    server: "152.53.236.22"
+    port: 443
+    uuid: "711c018e-2692-4aa8-93f3-544d83fcd16c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs"
+      short-id: "7a76f3c4b9dd"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_628"
+    type: vless
+    server: "vde.b.qaz.it.com"
+    port: 9543
+    uuid: "a9b542bb-38ef-4cb4-9bba-0741f84222af"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "storage.yandexcloud.net"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
+      short-id: "123abcdf"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_720"
+    type: vless
+    server: "62.93.166.168"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1622"
+    type: vless
+    server: "154.40.59.238"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "unsafe"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1294"
+    type: vless
+    server: "88.218.95.171"
+    port: 8443
+    uuid: "0926cac2-cdb1-405a-9454-796585658a24"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxytunnel-tb4.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxytunnel-tb4.pages.dev"
+  - name: "@DeltaKroneckerGithub_557"
+    type: vless
+    server: "172.66.170.172"
+    port: 443
+    uuid: "e081da45-9fae-4687-9376-f9a6a0dbbe83"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "e33xr.qzz.io"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/id-amz"
+      headers:
+        Host: "e33xr.qzz.io"
+  - name: "@DeltaKroneckerGithub_1084"
+    type: vless
+    server: "46.28.71.247"
+    port: 443
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
+      short-id: "0dfc23fe80778c00"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_146"
+    type: vless
+    server: "196.240.125.226"
+    port: 8443
+    uuid: "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "api-v1-6b0f0c5e.vmagnum.win"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_155"
+    type: vless
+    server: "185.71.216.177"
+    port: 2089
+    uuid: "e1eaef08-e4ff-4843-9926-c0c84a034bad"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34"
+      short-id: "deccc6fac1ddb0ff"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_526"
+    type: vless
+    server: "196.240.125.229"
+    port: 8443
+    uuid: "fedcf544-dc4f-4160-affc-d6aa35fc7e58"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "api-v1-6b10251e.vmagnum.win"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_505"
+    type: vless
+    server: "154.36.152.216"
+    port: 443
+    uuid: "052ad41f-7cf5-4027-b14d-c90f89e46103"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "dv37ircK63KvcVZwv3XJiUXvOsiP-dEsZQ3gXDdPmRs"
+      short-id: "a3f7c2e1b9d4"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1553"
+    type: vless
+    server: "108.158.198.2"
+    port: 443
+    uuid: "7a42d986-f0b8-46e7-82cf-9516e168a613"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dkfsoyk9ju2as.cloudfront.net"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "dkfsoyk9ju2as.cloudfront.net"
+  - name: "@DeltaKroneckerGithub_31"
+    type: vless
+    server: "103.106.229.177"
+    port: 21004
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "4e0418d648f86141"
+  - name: "@DeltaKroneckerGithub_1404"
+    type: vless
+    server: "104.17.27.82"
+    port: 8443
+    uuid: "0926cac2-cdb1-405a-9454-796585658a24"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxytunnel-9ia.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxytunnel-9ia.pages.dev"
+  - name: "@DeltaKroneckerGithub_675"
+    type: vless
+    server: "5.175.141.15"
+    port: 443
+    uuid: "3daa3f9c-9d4b-42bb-8eac-10688e6a1b46"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "worker3.kawad96201.workers.dev"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/Nu2VsE5wrioADb0C"
+      headers:
+        Host: "worker3.kawad96201.workers.dev"
+  - name: "@DeltaKroneckerGithub_1268"
+    type: vless
+    server: "nl-ams-ovh-01.kolhoz.fuck-rkn.xyz"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "crops-video.download"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_239"
+    type: vless
+    server: "196.196.148.63"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "717252g.nl8.h1clayd.click"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
+      short-id: "d3bd772514c87d28"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "204adda7e3da"
+  - name: "@DeltaKroneckerGithub_903"
+    type: vless
+    server: "usaamirusa.crackerbinam.org"
+    port: 32498
+    uuid: "e8b1e648-61d0-4d2b-b201-42ac356208c0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "pL7pLCpUYQ1D8OM_WxZfLRKtc_gsXJ161YCkEuF6wG4"
+      short-id: "8c026d7eeacbc2b5"
+  - name: "@DeltaKroneckerGithub_1026"
+    type: vless
+    server: "104.16.10.135"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "qq"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_311"
+    type: vless
+    server: "191.217.215.186"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "191.217.215.186"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1671"
+    type: vless
+    server: "104.26.0.1"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1292"
+    type: vless
+    server: "103.246.248.3"
+    port: 443
+    uuid: "2268adb8-613b-42ec-85d4-abc53051517b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "pl.slopworks.co.uk"
+    client-fingerprint: "chrome"
+  - name: "@DeltaKroneckerGithub_104"
+    type: vless
+    server: "13.140.253.35"
+    port: 443
+    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
+    client-fingerprint: "firefox"
+    network: ws
+    ws-opts:
+      path: "/c54a815e676d9acc"
+      headers:
+        Host: "xray-ikmqcro3-rapid-river-6.cloady.io"
+  - name: "@DeltaKroneckerGithub_774"
+    type: vless
+    server: "104.21.0.1"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1325"
+    type: vless
+    server: "205.186.112.19"
+    port: 443
+    uuid: "f1a04d4c-56b3-4f93-a4ec-91a5039a48bd"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY"
+      short-id: "cce23a6bce3bc925"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_798"
+    type: vless
+    server: "104.21.63.142"
+    port: 2052
+    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/rain1226"
+      headers:
+        Host: "eu02.123450908.xyz"
+  - name: "@DeltaKroneckerGithub_956"
+    type: vless
+    server: "82.118.22.161"
+    port: 443
+    uuid: "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E"
+      short-id: "fa3ea655619a3e78"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_518"
+    type: vless
+    server: "172.64.149.65"
+    port: 443
+    uuid: "5dc15e15-f285-4a9d-959b-0e4fbdd77b63"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "powered-by-surena.configfarsi695fcfe8a2e58.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "powered-by-surena.configfarsi695fcfe8a2e58.workers.dev"
+  - name: "@DeltaKroneckerGithub_949"
+    type: vless
+    server: "38.76.180.144"
+    port: 443
+    uuid: "3e3396ce-d6ec-42ee-b854-1dca9fcb2749"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.microsoft.com"
+    network: ws
+    ws-opts:
+      path: "/d4f1a9b2-ws"
+  - name: "@DeltaKroneckerGithub_334"
+    type: vless
+    server: "143.246.200.104"
+    port: 443
+    uuid: "b0eae1c8-ad3e-42f3-9942-00c1a2d2d52b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fi3.yndx-game.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1730"
+    type: vless
+    server: "93.77.191.33"
+    port: 8566
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.siemens.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ"
+      short-id: "d53141e2"
+  - name: "@DeltaKroneckerGithub_1317"
+    type: vless
+    server: "83.243.86.189"
+    port: 443
+    uuid: "cd78f948-69a7-43e6-b1b3-fa09eba50d5d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.tradingview.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk"
+      short-id: "3d6eb45b18abfd6a"
+  - name: "@DeltaKroneckerGithub_418"
+    type: vless
+    server: "xray2-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "31051958-3b3c-4be8-b3d7-27b02a9a0370"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1290"
+    type: vless
+    server: "platform118.golnamakcert.top"
+    port: 80
+    uuid: "e13cf851-b4fd-413b-8d49-146e6eb8e5d4"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/platform118"
+  - name: "@DeltaKroneckerGithub_1585"
+    type: vless
+    server: "196.245.153.104"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "ios"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+  - name: "@DeltaKroneckerGithub_1510"
+    type: vless
+    server: "45.192.12.95"
+    port: 443
+    uuid: "7eade002-2405-43cd-8702-7c17e78ecbf7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4"
+      short-id: ""
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "@DeltaKroneckerGithub_1154"
+    type: vless
+    server: "185.125.103.62"
+    port: 8082
+    uuid: "72af1965-ec91-4376-82b1-75be51885506"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev"
+  - name: "@DeltaKroneckerGithub_691"
+    type: vless
+    server: "172.67.204.145"
+    port: 2053
+    uuid: "40af9131-d540-448a-bc56-5bba147a1dc3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxy-1cu.pages.dev"
+    client-fingerprint: "edge"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxy-1cu.pages.dev"
+  - name: "@DeltaKroneckerGithub_20"
+    type: vless
+    server: "92.243.74.13"
+    port: 443
+    uuid: "98c144e9-6254-4178-a17a-42ed91d04cb2"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "gm3.omgcloud.ru"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "kPK-5_69umJb2-wJESlWtunsbnL0m-XmE4Jx9Uesqxk"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1549"
+    type: vless
+    server: "217.60.190.85"
+    port: 443
+    uuid: "9522779f-3a9c-4c19-a9ab-9411b16422ab"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "gm.omgcloud.ru"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_670"
+    type: vless
+    server: "43.129.80.179"
+    port: 8443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_291"
+    type: vless
+    server: "187.52.45.179"
+    port: 34812
+    uuid: "a449d403-11e5-4378-a215-b9b3c1c4e21d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cz2.jetstoreapp.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU"
+      short-id: "8643513c64b7f35e"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "7acacc2cc9d3"
+  - name: "@DeltaKroneckerGithub_328"
+    type: vless
+    server: "45.77.241.190"
+    port: 8441
+    uuid: "b9024b95-9128-4e39-a4ec-1025088ed9f7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev"
+  - name: "@DeltaKroneckerGithub_1433"
+    type: vless
+    server: "94.228.169.99"
+    port: 443
+    uuid: "0e9f8f09-0750-4d49-ad76-715d8efc6682"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.google.com"
+    reality-opts:
+      public-key: "8cphZkFT7iEEJXiTO-30BkwnQ1yQSOfcz-9sco-rMng"
+      short-id: "70e62276c8cbe1e4"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1722"
+    type: vless
+    server: "020684g.us3.nodegate.club"
+    port: 443
+    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "020684g.us3.nodegate.club"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o"
+      short-id: "49fc8f7b5d9f71ad"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "7d66dffa43a4"
+  - name: "@DeltaKroneckerGithub_314"
+    type: vless
+    server: "138.124.86.230"
+    port: 48115
+    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "138-124-86-230.sslip.io"
+    client-fingerprint: "firefox"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "138-124-86-230-sslip-io"
+  - name: "@DeltaKroneckerGithub_769"
+    type: vless
+    server: "510.150333.xyz"
+    port: 21004
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA"
+      short-id: "4e0418d648f86141"
+  - name: "@DeltaKroneckerGithub_300"
+    type: vless
+    server: "154.31.112.237"
+    port: 26418
+    uuid: "bb7ece87-1ef1-4d49-8847-7e8736bb77a8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/@Marisa_kristi"
+      headers:
+        Host: "bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev"
+  - name: "@DeltaKroneckerGithub_1523"
+    type: vless
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    udp: true
+  - name: "@DeltaKroneckerGithub_613"
+    type: vless
+    server: "199.102.217.41"
+    port: 443
+    uuid: "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+  - name: "@DeltaKroneckerGithub_1448"
+    type: vless
+    server: "f3bca5t.se5.hopnode.icu"
+    port: 443
+    uuid: "2da4ad05-f029-43a1-927c-fa50b817f2b5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "f3bca5t.se5.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo"
+      short-id: "7a1d77c38b46e553"
+  - name: "@DeltaKroneckerGithub_243"
+    type: vless
+    server: "xray2-direct-mci1-fs-ce.freesocks.work"
+    port: 443
+    uuid: "caafc85a-a170-410d-bf93-0904082f311a"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dl.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_471"
+    type: vless
+    server: "47.84.226.221"
+    port: 443
+    uuid: "49b91402-f8e3-4390-9d7b-b7eddc2684a4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.samsung.com"
+    reality-opts:
+      public-key: "gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo"
+      short-id: "e1c483f9d4437d42"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1674"
+    type: vless
+    server: "leviko-pl4308.shopingggg.ir"
+    port: 777
+    uuid: "3716f057-f2d3-4924-8998-7a5729af7304"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "it.nvidia.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU"
+      short-id: "8a0cce76"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "@DeltaKroneckerGithub_623"
+    type: vless
+    server: "69.48.201.136"
+    port: 30016
+    uuid: "03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/usserver"
+      headers:
+        Host: "uspanel.unixzone.us"
+  - name: "@DeltaKroneckerGithub_1690"
+    type: vless
+    server: "185.253.44.97"
+    port: 443
+    uuid: "0926cac2-cdb1-405a-9454-796585658a24"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proxytunnel-tb4.pages.dev"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "proxytunnel-tb4.pages.dev"
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Auto"
+      - "Load Balance"
+
+      
+  - name: "Auto"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 30
+    lazy: true
+    proxies:
+      - "@DeltaKroneckerGithub_129"
+      - "@DeltaKroneckerGithub_351"
+      - "@DeltaKroneckerGithub_943"
+      - "@DeltaKroneckerGithub_216"
+      - "@DeltaKroneckerGithub_888"
+      - "@DeltaKroneckerGithub_466"
+      - "@DeltaKroneckerGithub_120"
+      - "@DeltaKroneckerGithub_1453"
+      - "@DeltaKroneckerGithub_434"
+      - "@DeltaKroneckerGithub_1508"
+      - "@DeltaKroneckerGithub_1682"
+      - "@DeltaKroneckerGithub_926"
+      - "@DeltaKroneckerGithub_1158"
+      - "@DeltaKroneckerGithub_75"
+      - "@DeltaKroneckerGithub_1760"
+      - "@DeltaKroneckerGithub_607"
+      - "@DeltaKroneckerGithub_967"
+      - "@DeltaKroneckerGithub_1270"
+      - "@DeltaKroneckerGithub_261"
+      - "@DeltaKroneckerGithub_980"
+      - "@DeltaKroneckerGithub_947"
+      - "@DeltaKroneckerGithub_1667"
+      - "@DeltaKroneckerGithub_973"
+      - "@DeltaKroneckerGithub_1582"
+      - "@DeltaKroneckerGithub_341"
+      - "@DeltaKroneckerGithub_1441"
+      - "@DeltaKroneckerGithub_707"
+      - "@DeltaKroneckerGithub_1550"
+      - "@DeltaKroneckerGithub_1424"
+      - "@DeltaKroneckerGithub_1474"
+      - "@DeltaKroneckerGithub_1427"
+      - "@DeltaKroneckerGithub_1421"
+      - "@DeltaKroneckerGithub_383"
+      - "@DeltaKroneckerGithub_553"
+      - "@DeltaKroneckerGithub_512"
+      - "@DeltaKroneckerGithub_1091"
+      - "@DeltaKroneckerGithub_664"
+      - "@DeltaKroneckerGithub_747"
+      - "@DeltaKroneckerGithub_1561"
+      - "@DeltaKroneckerGithub_1068"
+      - "@DeltaKroneckerGithub_927"
+      - "@DeltaKroneckerGithub_165"
+      - "@DeltaKroneckerGithub_1333"
+      - "@DeltaKroneckerGithub_1234"
+      - "@DeltaKroneckerGithub_522"
+      - "@DeltaKroneckerGithub_865"
+      - "@DeltaKroneckerGithub_410"
+      - "@DeltaKroneckerGithub_1345"
+      - "@DeltaKroneckerGithub_1611"
+      - "@DeltaKroneckerGithub_1505"
+      - "@DeltaKroneckerGithub_1439"
+      - "@DeltaKroneckerGithub_1467"
+      - "@DeltaKroneckerGithub_695"
+      - "@DeltaKroneckerGithub_764"
+      - "@DeltaKroneckerGithub_1169"
+      - "@DeltaKroneckerGithub_302"
+      - "@DeltaKroneckerGithub_177"
+      - "@DeltaKroneckerGithub_933"
+      - "@DeltaKroneckerGithub_407"
+      - "@DeltaKroneckerGithub_1603"
+      - "@DeltaKroneckerGithub_794"
+      - "@DeltaKroneckerGithub_551"
+      - "@DeltaKroneckerGithub_1497"
+      - "@DeltaKroneckerGithub_984"
+      - "@DeltaKroneckerGithub_657"
+      - "@DeltaKroneckerGithub_870"
+      - "@DeltaKroneckerGithub_1130"
+      - "@DeltaKroneckerGithub_1725"
+      - "@DeltaKroneckerGithub_349"
+      - "@DeltaKroneckerGithub_281"
+      - "@DeltaKroneckerGithub_963"
+      - "@DeltaKroneckerGithub_250"
+      - "@DeltaKroneckerGithub_1039"
+      - "@DeltaKroneckerGithub_777"
+      - "@DeltaKroneckerGithub_912"
+      - "@DeltaKroneckerGithub_43"
+      - "@DeltaKroneckerGithub_1101"
+      - "@DeltaKroneckerGithub_293"
+      - "@DeltaKroneckerGithub_308"
+      - "@DeltaKroneckerGithub_634"
+      - "@DeltaKroneckerGithub_1146"
+      - "@DeltaKroneckerGithub_816"
+      - "@DeltaKroneckerGithub_896"
+      - "@DeltaKroneckerGithub_357"
+      - "@DeltaKroneckerGithub_604"
+      - "@DeltaKroneckerGithub_1579"
+      - "@DeltaKroneckerGithub_1240"
+      - "@DeltaKroneckerGithub_703"
+      - "@DeltaKroneckerGithub_655"
+      - "@DeltaKroneckerGithub_235"
+      - "@DeltaKroneckerGithub_1150"
+      - "@DeltaKroneckerGithub_499"
+      - "@DeltaKroneckerGithub_290"
+      - "@DeltaKroneckerGithub_488"
+      - "@DeltaKroneckerGithub_1038"
+      - "@DeltaKroneckerGithub_677"
+      - "@DeltaKroneckerGithub_143"
+      - "@DeltaKroneckerGithub_1227"
+      - "@DeltaKroneckerGithub_1095"
+      - "@DeltaKroneckerGithub_296"
+      - "@DeltaKroneckerGithub_354"
+      - "@DeltaKroneckerGithub_1081"
+      - "@DeltaKroneckerGithub_524"
+      - "@DeltaKroneckerGithub_392"
+      - "@DeltaKroneckerGithub_385"
+      - "@DeltaKroneckerGithub_559"
+      - "@DeltaKroneckerGithub_1532"
+      - "@DeltaKroneckerGithub_504"
+      - "@DeltaKroneckerGithub_1190"
+      - "@DeltaKroneckerGithub_287"
+      - "@DeltaKroneckerGithub_73"
+      - "@DeltaKroneckerGithub_1699"
+      - "@DeltaKroneckerGithub_266"
+      - "@DeltaKroneckerGithub_772"
+      - "@DeltaKroneckerGithub_1080"
+      - "@DeltaKroneckerGithub_935"
+      - "@DeltaKroneckerGithub_599"
+      - "@DeltaKroneckerGithub_1675"
+      - "@DeltaKroneckerGithub_315"
+      - "@DeltaKroneckerGithub_1050"
+      - "@DeltaKroneckerGithub_1627"
+      - "@DeltaKroneckerGithub_36"
+      - "@DeltaKroneckerGithub_1463"
+      - "@DeltaKroneckerGithub_726"
+      - "@DeltaKroneckerGithub_1269"
+      - "@DeltaKroneckerGithub_936"
+      - "@DeltaKroneckerGithub_1456"
+      - "@DeltaKroneckerGithub_391"
+      - "@DeltaKroneckerGithub_439"
+      - "@DeltaKroneckerGithub_783"
+      - "@DeltaKroneckerGithub_1170"
+      - "@DeltaKroneckerGithub_768"
+      - "@DeltaKroneckerGithub_1383"
+      - "@DeltaKroneckerGithub_820"
+      - "@DeltaKroneckerGithub_782"
+      - "@DeltaKroneckerGithub_1223"
+      - "@DeltaKroneckerGithub_474"
+      - "@DeltaKroneckerGithub_1174"
+      - "@DeltaKroneckerGithub_1009"
+      - "@DeltaKroneckerGithub_1046"
+      - "@DeltaKroneckerGithub_610"
+      - "@DeltaKroneckerGithub_76"
+      - "@DeltaKroneckerGithub_1719"
+      - "@DeltaKroneckerGithub_1374"
+      - "@DeltaKroneckerGithub_810"
+      - "@DeltaKroneckerGithub_520"
+      - "@DeltaKroneckerGithub_1729"
+      - "@DeltaKroneckerGithub_1021"
+      - "@DeltaKroneckerGithub_588"
+      - "@DeltaKroneckerGithub_1044"
+      - "@DeltaKroneckerGithub_834"
+      - "@DeltaKroneckerGithub_1619"
+      - "@DeltaKroneckerGithub_637"
+      - "@DeltaKroneckerGithub_1568"
+      - "@DeltaKroneckerGithub_1332"
+      - "@DeltaKroneckerGithub_538"
+      - "@DeltaKroneckerGithub_1246"
+      - "@DeltaKroneckerGithub_875"
+      - "@DeltaKroneckerGithub_563"
+      - "@DeltaKroneckerGithub_467"
+      - "@DeltaKroneckerGithub_92"
+      - "@DeltaKroneckerGithub_1300"
+      - "@DeltaKroneckerGithub_41"
+      - "@DeltaKroneckerGithub_507"
+      - "@DeltaKroneckerGithub_1323"
+      - "@DeltaKroneckerGithub_8"
+      - "@DeltaKroneckerGithub_1244"
+      - "@DeltaKroneckerGithub_832"
+      - "@DeltaKroneckerGithub_1634"
+      - "@DeltaKroneckerGithub_628"
+      - "@DeltaKroneckerGithub_720"
+      - "@DeltaKroneckerGithub_1622"
+      - "@DeltaKroneckerGithub_1294"
+      - "@DeltaKroneckerGithub_557"
+      - "@DeltaKroneckerGithub_1084"
+      - "@DeltaKroneckerGithub_146"
+      - "@DeltaKroneckerGithub_155"
+      - "@DeltaKroneckerGithub_526"
+      - "@DeltaKroneckerGithub_505"
+      - "@DeltaKroneckerGithub_1553"
+      - "@DeltaKroneckerGithub_31"
+      - "@DeltaKroneckerGithub_1404"
+      - "@DeltaKroneckerGithub_675"
+      - "@DeltaKroneckerGithub_1268"
+      - "@DeltaKroneckerGithub_239"
+      - "@DeltaKroneckerGithub_903"
+      - "@DeltaKroneckerGithub_1026"
+      - "@DeltaKroneckerGithub_311"
+      - "@DeltaKroneckerGithub_1671"
+      - "@DeltaKroneckerGithub_1292"
+      - "@DeltaKroneckerGithub_104"
+      - "@DeltaKroneckerGithub_774"
+      - "@DeltaKroneckerGithub_1325"
+      - "@DeltaKroneckerGithub_798"
+      - "@DeltaKroneckerGithub_956"
+      - "@DeltaKroneckerGithub_518"
+      - "@DeltaKroneckerGithub_949"
+      - "@DeltaKroneckerGithub_334"
+      - "@DeltaKroneckerGithub_1730"
+      - "@DeltaKroneckerGithub_1317"
+      - "@DeltaKroneckerGithub_418"
+      - "@DeltaKroneckerGithub_1290"
+      - "@DeltaKroneckerGithub_1585"
+      - "@DeltaKroneckerGithub_1510"
+      - "@DeltaKroneckerGithub_1154"
+      - "@DeltaKroneckerGithub_691"
+      - "@DeltaKroneckerGithub_20"
+      - "@DeltaKroneckerGithub_1549"
+      - "@DeltaKroneckerGithub_670"
+      - "@DeltaKroneckerGithub_291"
+      - "@DeltaKroneckerGithub_328"
+      - "@DeltaKroneckerGithub_1433"
+      - "@DeltaKroneckerGithub_1722"
+      - "@DeltaKroneckerGithub_314"
+      - "@DeltaKroneckerGithub_769"
+      - "@DeltaKroneckerGithub_300"
+      - "@DeltaKroneckerGithub_1523"
+      - "@DeltaKroneckerGithub_613"
+      - "@DeltaKroneckerGithub_1448"
+      - "@DeltaKroneckerGithub_243"
+      - "@DeltaKroneckerGithub_471"
+      - "@DeltaKroneckerGithub_1674"
+      - "@DeltaKroneckerGithub_623"
+      - "@DeltaKroneckerGithub_1690"
+
+
+  - name: "Load Balance"
+    type: load-balance
+    strategy: round-robin
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - "@DeltaKroneckerGithub_129"
+      - "@DeltaKroneckerGithub_351"
+      - "@DeltaKroneckerGithub_943"
+      - "@DeltaKroneckerGithub_216"
+      - "@DeltaKroneckerGithub_888"
+      - "@DeltaKroneckerGithub_466"
+      - "@DeltaKroneckerGithub_120"
+      - "@DeltaKroneckerGithub_1453"
+      - "@DeltaKroneckerGithub_434"
+      - "@DeltaKroneckerGithub_1508"
+      - "@DeltaKroneckerGithub_1682"
+      - "@DeltaKroneckerGithub_926"
+      - "@DeltaKroneckerGithub_1158"
+      - "@DeltaKroneckerGithub_75"
+      - "@DeltaKroneckerGithub_1760"
+      - "@DeltaKroneckerGithub_607"
+      - "@DeltaKroneckerGithub_967"
+      - "@DeltaKroneckerGithub_1270"
+      - "@DeltaKroneckerGithub_261"
+      - "@DeltaKroneckerGithub_980"
+      - "@DeltaKroneckerGithub_947"
+      - "@DeltaKroneckerGithub_1667"
+      - "@DeltaKroneckerGithub_973"
+      - "@DeltaKroneckerGithub_1582"
+      - "@DeltaKroneckerGithub_341"
+      - "@DeltaKroneckerGithub_1441"
+      - "@DeltaKroneckerGithub_707"
+      - "@DeltaKroneckerGithub_1550"
+      - "@DeltaKroneckerGithub_1424"
+      - "@DeltaKroneckerGithub_1474"
+      - "@DeltaKroneckerGithub_1427"
+      - "@DeltaKroneckerGithub_1421"
+      - "@DeltaKroneckerGithub_383"
+      - "@DeltaKroneckerGithub_553"
+      - "@DeltaKroneckerGithub_512"
+      - "@DeltaKroneckerGithub_1091"
+      - "@DeltaKroneckerGithub_664"
+      - "@DeltaKroneckerGithub_747"
+      - "@DeltaKroneckerGithub_1561"
+      - "@DeltaKroneckerGithub_1068"
+      - "@DeltaKroneckerGithub_927"
+      - "@DeltaKroneckerGithub_165"
+      - "@DeltaKroneckerGithub_1333"
+      - "@DeltaKroneckerGithub_1234"
+      - "@DeltaKroneckerGithub_522"
+      - "@DeltaKroneckerGithub_865"
+      - "@DeltaKroneckerGithub_410"
+      - "@DeltaKroneckerGithub_1345"
+      - "@DeltaKroneckerGithub_1611"
+      - "@DeltaKroneckerGithub_1505"
+      - "@DeltaKroneckerGithub_1439"
+      - "@DeltaKroneckerGithub_1467"
+      - "@DeltaKroneckerGithub_695"
+      - "@DeltaKroneckerGithub_764"
+      - "@DeltaKroneckerGithub_1169"
+      - "@DeltaKroneckerGithub_302"
+      - "@DeltaKroneckerGithub_177"
+      - "@DeltaKroneckerGithub_933"
+      - "@DeltaKroneckerGithub_407"
+      - "@DeltaKroneckerGithub_1603"
+      - "@DeltaKroneckerGithub_794"
+      - "@DeltaKroneckerGithub_551"
+      - "@DeltaKroneckerGithub_1497"
+      - "@DeltaKroneckerGithub_984"
+      - "@DeltaKroneckerGithub_657"
+      - "@DeltaKroneckerGithub_870"
+      - "@DeltaKroneckerGithub_1130"
+      - "@DeltaKroneckerGithub_1725"
+      - "@DeltaKroneckerGithub_349"
+      - "@DeltaKroneckerGithub_281"
+      - "@DeltaKroneckerGithub_963"
+      - "@DeltaKroneckerGithub_250"
+      - "@DeltaKroneckerGithub_1039"
+      - "@DeltaKroneckerGithub_777"
+      - "@DeltaKroneckerGithub_912"
+      - "@DeltaKroneckerGithub_43"
+      - "@DeltaKroneckerGithub_1101"
+      - "@DeltaKroneckerGithub_293"
+      - "@DeltaKroneckerGithub_308"
+      - "@DeltaKroneckerGithub_634"
+      - "@DeltaKroneckerGithub_1146"
+      - "@DeltaKroneckerGithub_816"
+      - "@DeltaKroneckerGithub_896"
+      - "@DeltaKroneckerGithub_357"
+      - "@DeltaKroneckerGithub_604"
+      - "@DeltaKroneckerGithub_1579"
+      - "@DeltaKroneckerGithub_1240"
+      - "@DeltaKroneckerGithub_703"
+      - "@DeltaKroneckerGithub_655"
+      - "@DeltaKroneckerGithub_235"
+      - "@DeltaKroneckerGithub_1150"
+      - "@DeltaKroneckerGithub_499"
+      - "@DeltaKroneckerGithub_290"
+      - "@DeltaKroneckerGithub_488"
+      - "@DeltaKroneckerGithub_1038"
+      - "@DeltaKroneckerGithub_677"
+      - "@DeltaKroneckerGithub_143"
+      - "@DeltaKroneckerGithub_1227"
+      - "@DeltaKroneckerGithub_1095"
+      - "@DeltaKroneckerGithub_296"
+      - "@DeltaKroneckerGithub_354"
+      - "@DeltaKroneckerGithub_1081"
+      - "@DeltaKroneckerGithub_524"
+      - "@DeltaKroneckerGithub_392"
+      - "@DeltaKroneckerGithub_385"
+      - "@DeltaKroneckerGithub_559"
+      - "@DeltaKroneckerGithub_1532"
+      - "@DeltaKroneckerGithub_504"
+      - "@DeltaKroneckerGithub_1190"
+      - "@DeltaKroneckerGithub_287"
+      - "@DeltaKroneckerGithub_73"
+      - "@DeltaKroneckerGithub_1699"
+      - "@DeltaKroneckerGithub_266"
+      - "@DeltaKroneckerGithub_772"
+      - "@DeltaKroneckerGithub_1080"
+      - "@DeltaKroneckerGithub_935"
+      - "@DeltaKroneckerGithub_599"
+      - "@DeltaKroneckerGithub_1675"
+      - "@DeltaKroneckerGithub_315"
+      - "@DeltaKroneckerGithub_1050"
+      - "@DeltaKroneckerGithub_1627"
+      - "@DeltaKroneckerGithub_36"
+      - "@DeltaKroneckerGithub_1463"
+      - "@DeltaKroneckerGithub_726"
+      - "@DeltaKroneckerGithub_1269"
+      - "@DeltaKroneckerGithub_936"
+      - "@DeltaKroneckerGithub_1456"
+      - "@DeltaKroneckerGithub_391"
+      - "@DeltaKroneckerGithub_439"
+      - "@DeltaKroneckerGithub_783"
+      - "@DeltaKroneckerGithub_1170"
+      - "@DeltaKroneckerGithub_768"
+      - "@DeltaKroneckerGithub_1383"
+      - "@DeltaKroneckerGithub_820"
+      - "@DeltaKroneckerGithub_782"
+      - "@DeltaKroneckerGithub_1223"
+      - "@DeltaKroneckerGithub_474"
+      - "@DeltaKroneckerGithub_1174"
+      - "@DeltaKroneckerGithub_1009"
+      - "@DeltaKroneckerGithub_1046"
+      - "@DeltaKroneckerGithub_610"
+      - "@DeltaKroneckerGithub_76"
+      - "@DeltaKroneckerGithub_1719"
+      - "@DeltaKroneckerGithub_1374"
+      - "@DeltaKroneckerGithub_810"
+      - "@DeltaKroneckerGithub_520"
+      - "@DeltaKroneckerGithub_1729"
+      - "@DeltaKroneckerGithub_1021"
+      - "@DeltaKroneckerGithub_588"
+      - "@DeltaKroneckerGithub_1044"
+      - "@DeltaKroneckerGithub_834"
+      - "@DeltaKroneckerGithub_1619"
+      - "@DeltaKroneckerGithub_637"
+      - "@DeltaKroneckerGithub_1568"
+      - "@DeltaKroneckerGithub_1332"
+      - "@DeltaKroneckerGithub_538"
+      - "@DeltaKroneckerGithub_1246"
+      - "@DeltaKroneckerGithub_875"
+      - "@DeltaKroneckerGithub_563"
+      - "@DeltaKroneckerGithub_467"
+      - "@DeltaKroneckerGithub_92"
+      - "@DeltaKroneckerGithub_1300"
+      - "@DeltaKroneckerGithub_41"
+      - "@DeltaKroneckerGithub_507"
+      - "@DeltaKroneckerGithub_1323"
+      - "@DeltaKroneckerGithub_8"
+      - "@DeltaKroneckerGithub_1244"
+      - "@DeltaKroneckerGithub_832"
+      - "@DeltaKroneckerGithub_1634"
+      - "@DeltaKroneckerGithub_628"
+      - "@DeltaKroneckerGithub_720"
+      - "@DeltaKroneckerGithub_1622"
+      - "@DeltaKroneckerGithub_1294"
+      - "@DeltaKroneckerGithub_557"
+      - "@DeltaKroneckerGithub_1084"
+      - "@DeltaKroneckerGithub_146"
+      - "@DeltaKroneckerGithub_155"
+      - "@DeltaKroneckerGithub_526"
+      - "@DeltaKroneckerGithub_505"
+      - "@DeltaKroneckerGithub_1553"
+      - "@DeltaKroneckerGithub_31"
+      - "@DeltaKroneckerGithub_1404"
+      - "@DeltaKroneckerGithub_675"
+      - "@DeltaKroneckerGithub_1268"
+      - "@DeltaKroneckerGithub_239"
+      - "@DeltaKroneckerGithub_903"
+      - "@DeltaKroneckerGithub_1026"
+      - "@DeltaKroneckerGithub_311"
+      - "@DeltaKroneckerGithub_1671"
+      - "@DeltaKroneckerGithub_1292"
+      - "@DeltaKroneckerGithub_104"
+      - "@DeltaKroneckerGithub_774"
+      - "@DeltaKroneckerGithub_1325"
+      - "@DeltaKroneckerGithub_798"
+      - "@DeltaKroneckerGithub_956"
+      - "@DeltaKroneckerGithub_518"
+      - "@DeltaKroneckerGithub_949"
+      - "@DeltaKroneckerGithub_334"
+      - "@DeltaKroneckerGithub_1730"
+      - "@DeltaKroneckerGithub_1317"
+      - "@DeltaKroneckerGithub_418"
+      - "@DeltaKroneckerGithub_1290"
+      - "@DeltaKroneckerGithub_1585"
+      - "@DeltaKroneckerGithub_1510"
+      - "@DeltaKroneckerGithub_1154"
+      - "@DeltaKroneckerGithub_691"
+      - "@DeltaKroneckerGithub_20"
+      - "@DeltaKroneckerGithub_1549"
+      - "@DeltaKroneckerGithub_670"
+      - "@DeltaKroneckerGithub_291"
+      - "@DeltaKroneckerGithub_328"
+      - "@DeltaKroneckerGithub_1433"
+      - "@DeltaKroneckerGithub_1722"
+      - "@DeltaKroneckerGithub_314"
+      - "@DeltaKroneckerGithub_769"
+      - "@DeltaKroneckerGithub_300"
+      - "@DeltaKroneckerGithub_1523"
+      - "@DeltaKroneckerGithub_613"
+      - "@DeltaKroneckerGithub_1448"
+      - "@DeltaKroneckerGithub_243"
+      - "@DeltaKroneckerGithub_471"
+      - "@DeltaKroneckerGithub_1674"
+      - "@DeltaKroneckerGithub_623"
+      - "@DeltaKroneckerGithub_1690"
+
+rules:
+  - MATCH,PROXY

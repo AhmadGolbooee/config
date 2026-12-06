@@ -62,20 +62,6 @@ dns:
 proxies:
   - name: "🇳🇿_1"
     type: vless
-    server: "166.0.25.92"
-    port: 443
-    uuid: "ea240abb-cbff-4250-a7e2-81fead273be4"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.amazon.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs"
-      short-id: "f616956add605348"
-    flow: "xtls-rprx-vision"
-  - name: "🇳🇿_2"
-    type: vless
     server: "205.186.112.19"
     port: 443
     uuid: "f1a04d4c-56b3-4f93-a4ec-91a5039a48bd"
@@ -87,6 +73,20 @@ proxies:
     reality-opts:
       public-key: "cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY"
       short-id: "cce23a6bce3bc925"
+    flow: "xtls-rprx-vision"
+  - name: "🇳🇿_2"
+    type: vless
+    server: "166.0.25.92"
+    port: 443
+    uuid: "ea240abb-cbff-4250-a7e2-81fead273be4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs"
+      short-id: "f616956add605348"
     flow: "xtls-rprx-vision"
 
 proxy-groups:

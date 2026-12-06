@@ -62,19 +62,106 @@ dns:
 proxies:
   - name: "🇷🇺_1"
     type: vless
-    server: "84.23.52.53"
-    port: 2109
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    server: "188.130.231.29"
+    port: 8504
+    uuid: "c27cd3d2-412f-4c27-a819-1b0d2986cf29"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "59e3e5.relay-edge.net"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
+    servername: "janena.karzino-connected.com"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
   - name: "🇷🇺_2"
+    type: vless
+    server: "176.114.83.149"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ybozcecwygfzwnshos.fcloudservices.site"
+    client-fingerprint: "firefox"
+  - name: "🇷🇺_3"
+    type: vless
+    server: "176.114.83.150"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "hmtbcefmiocemainqk.fcloudservices.site"
+    client-fingerprint: "firefox"
+  - name: "🇷🇺_4"
+    type: vless
+    server: "176.114.83.151"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "pxpeqpugxqgenehgaf.fcloudservices.site"
+    client-fingerprint: "firefox"
+  - name: "🇷🇺_5"
+    type: vless
+    server: "138.16.240.59"
+    port: 12443
+    uuid: "4a6001ed-9a73-4d1d-8f1a-b62ee7c7b625"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cdn-glavslush.herumhas.shop"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_6"
+    type: vless
+    server: "93.77.191.33"
+    port: 8560
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.asus.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM"
+      short-id: "d8fb7d63"
+  - name: "🇷🇺_7"
+    type: vless
+    server: "176.114.83.147"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "okaqyrrjjtgvihuows.fcloudservices.site"
+  - name: "🇷🇺_8"
+    type: vless
+    server: "93.77.191.33"
+    port: 8551
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.nvidia.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A"
+      short-id: "b584f888"
+  - name: "🇷🇺_9"
+    type: vless
+    server: "691fd6t.de15.hopnode.icu"
+    port: 443
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "691fd6t.de15.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks"
+      short-id: "03aa1508a969c267"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_10"
     type: vless
     server: "edge.bookmai.com"
     port: 443
@@ -88,85 +175,19 @@ proxies:
       public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
       short-id: ""
     flow: "xtls-rprx-vision"
-  - name: "🇷🇺_3"
+  - name: "🇷🇺_11"
     type: vless
-    server: "176.114.83.147"
+    server: "46.8.220.11"
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
+    uuid: "ca416814-a49f-4994-8558-b0475df6b217"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "okaqyrrjjtgvihuows.fcloudservices.site"
-    client-fingerprint: "firefox"
-  - name: "🇷🇺_4"
-    type: vless
-    server: "37.235.217.114"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "mother-earth.fyi"
-    client-fingerprint: "firefox"
+    servername: "tvsportslive.fr"
     reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: ""
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_5"
-    type: vless
-    server: "176.114.83.145"
-    port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "pahocvqbxnqezrxqgy.fcloudservices.site"
-    client-fingerprint: "firefox"
-  - name: "🇷🇺_6"
-    type: vless
-    server: "188.225.35.207"
-    port: 443
-    uuid: "ab439f3f-f2be-40f5-8035-09c5ca9a84d1"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "ag.coffeezavr.online"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE"
-      short-id: "1276479846f68521"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_7"
-    type: vless
-    server: "89.208.210.17"
-    port: 2105
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "83df0a.relay-edge.net"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_8"
-    type: vless
-    server: "176.57.215.54"
-    port: 37508
-    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.oracle.com"
-    client-fingerprint: "ios"
-    reality-opts:
-      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
-      short-id: "d3"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: "🇷🇺_9"
+      public-key: "xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q"
+      short-id: "4a6efd81"
+  - name: "🇷🇺_12"
     type: vless
     server: "37.235.217.232"
     port: 443
@@ -180,65 +201,50 @@ proxies:
       public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
       short-id: ""
     flow: "xtls-rprx-vision"
-  - name: "🇷🇺_10"
-    type: vless
-    server: "200.169.185.25"
-    port: 443
-    uuid: "eababe24-e616-4d04-a1f7-64d737181bf4"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.velunatrixes.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4"
-      short-id: "a1b2c3d4e5f6a7b8"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "moktana.net.v1.StreamService"
-  - name: "🇷🇺_11"
-    type: vless
-    server: "84.23.52.53"
-    port: 2099
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "331456.relay-edge.net"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_12"
-    type: vless
-    server: "37.18.14.100"
-    port: 443
-    uuid: "420fc68c-efa5-48bd-9b61-aa5846f2dcfe"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "adaptation.sfera.x5.ru"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "6h878fDL8wqhw0WsRq7xfDVSDHGkzOdH7eaEv9afgDc"
-      short-id: "99aca601"
-    flow: "xtls-rprx-vision"
   - name: "🇷🇺_13"
     type: vless
-    server: "84.23.52.53"
-    port: 2103
-    uuid: "396c8904-49bf-4d4f-828e-ce86298e19f6"
+    server: "37.235.217.114"
+    port: 443
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "747f0e.relay-edge.net"
-    client-fingerprint: "qq"
+    servername: "mother-earth.fyi"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI"
-      short-id: "11f303a9ff001d7c"
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
     flow: "xtls-rprx-vision"
   - name: "🇷🇺_14"
+    type: vless
+    server: "93.77.191.33"
+    port: 8563
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.lg.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "BedNqqwPOEksE1OsE-YSEzHILT7F21f2v2xXRO-Txk8"
+      short-id: "e4eb6096"
+  - name: "🇷🇺_15"
+    type: vless
+    server: "176.57.215.54"
+    port: 37508
+    uuid: "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.oracle.com"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8"
+      short-id: "d3"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇷🇺_16"
     type: vless
     server: "93.77.191.33"
     port: 8553
@@ -247,23 +253,57 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "www.samsung.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI"
       short-id: "0c519095"
-  - name: "🇷🇺_15"
+  - name: "🇷🇺_17"
     type: vless
-    server: "93.77.191.33"
-    port: 8566
-    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    server: "176.114.83.145"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.siemens.com"
+    servername: "pahocvqbxnqezrxqgy.fcloudservices.site"
+  - name: "🇷🇺_18"
+    type: vless
+    server: "176.108.253.141"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ouvlfjgijrshkcinmb.fcloudservices.site"
+    client-fingerprint: "firefox"
+  - name: "🇷🇺_19"
+    type: vless
+    server: "155.212.190.83"
+    port: 443
+    uuid: "IMBAVPN_ebe820b6_1_1"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "amd.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0"
+      short-id: "02"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_20"
+    type: vless
+    server: "201.34.159.9"
+    port: 31001
+    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a7e9803d2255.j.cloudfront.hls.ttvnw.net"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ"
-      short-id: "d53141e2"
+      public-key: "2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc"
+      short-id: "5bc6cbb663c9561d"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -295,6 +335,11 @@ proxy-groups:
       - "🇷🇺_13"
       - "🇷🇺_14"
       - "🇷🇺_15"
+      - "🇷🇺_16"
+      - "🇷🇺_17"
+      - "🇷🇺_18"
+      - "🇷🇺_19"
+      - "🇷🇺_20"
 
 
   - name: "Load Balance"
@@ -318,6 +363,11 @@ proxy-groups:
       - "🇷🇺_13"
       - "🇷🇺_14"
       - "🇷🇺_15"
+      - "🇷🇺_16"
+      - "🇷🇺_17"
+      - "🇷🇺_18"
+      - "🇷🇺_19"
+      - "🇷🇺_20"
 
 rules:
   - MATCH,PROXY

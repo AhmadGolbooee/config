@@ -354,16 +354,8 @@ https://github.com/terik21/HiddifySubs-VlessKeys/raw/refs/heads/main/WhiteKeys
 https://github.com/theGreatPeter/v2rayNodes/raw/main/nodes.txt
 https://github.com/WhiteDNS/WhiteVPN
 https://github.com/wrfree/free/raw/main/ssr
-https://gitverse.ru/api/repos/bikinitw22/apelsintel/raw/branch/main/alive_bl.txt
-https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/selected.txt
-https://gitverse.ru/api/repos/flaafix/AetrisVPN_Black_list/raw/branch/master/configs.txt
-https://gitverse.ru/api/repos/LAMPA/LAMPA/raw/branch/master/Lampa
-https://gitverse.ru/api/repos/MishaLan/MishaLan/raw/branch/master/MishaLan.txt
-https://gitverse.ru/api/repos/Niyakwi/Kfg/raw/branch/master/new_file
-https://gitverse.ru/api/repos/ru-wbl/wl/raw/branch/master/KvRuVPN%2FKvRuVPN.txt
 https://gitverse.ru/api/repos/soulcoil/Haven/raw/branch/master/Haven
 https://gitverse.ru/api/repos/Vsevj/OBS/raw/branch/master/wwh
-https://gitverse.ru/api/repos/zieng2/wl/raw/branch/master/list_universal.txt
 https://glassdy.mavita.kdns.fr/sub/user/eyJ1IjoiY2hlbmxhbzc5MiIsImUiOjE3ODYwNzQxNzY5NTAsInMiOiJiZjFhMjU1YmM2OGYxMDA0In0?custom=1&protocol=default
 https://guolicheng.cfd/api/v1/client/subscribe?token=a7302892f5eb857735ce5b267184b3ee
 https://hubcom.xyz/sub/3/51404434-ecd7-4ed0-bd27-a0b521475320
@@ -645,8 +637,6 @@ https://raw.githubusercontent.com/justVisiting992/xray-Config-Collector/main/vme
 https://raw.githubusercontent.com/kaoxindalao/v2raycheshi/main/v2raycheshi
 https://raw.githubusercontent.com/kevin-wud/v2ray-node/main/clash.yaml
 https://raw.githubusercontent.com/Khlmbkv/-/refs/heads/main/Khlmbkv
-https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt
-https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/vless.txt
 https://raw.githubusercontent.com/kort0881/sbornik-vless/refs/heads/main/subs/ss_001.txt
 https://raw.githubusercontent.com/kort0881/sbornik-vless/refs/heads/main/subs/trojan_001.txt
 https://raw.githubusercontent.com/kort0881/sbornik-vless/refs/heads/main/subs/trojan_002.txt
@@ -1047,7 +1037,6 @@ https://s.812004.xyz/hQjspTEbpUBEd0tA
 https://s.812004.xyz/oHXJCJ6-xvvbc_6F
 https://s.812004.xyz/s_0F19MGwb7Aq-7Y
 https://s3.v2rayse.com/public/20251118/38aqgcre.yaml
-https://sany0116.jullianna.workers.dev/auto?b64
 https://skr.daozhangnb.dpdns.org/clash
 https://srfux4zuwq.qinyues4.cc/5ef430af5b56abc014330269fd045864
 https://starlink.aliyundeepsearch.sbs/s/0b2d9ea60d68e2e58c707b61c73a7e5d
@@ -1235,9 +1224,6 @@ https://raw.githubusercontent.com/Argh73/VpnConfigCollector/refs/heads/main/Spli
 https://raw.githubusercontent.com/Argh73/VpnConfigCollector/refs/heads/main/Splitted-By-Protocol/Vmess.txt
 https://raw.githubusercontent.com/Argh94/Proxy-List/refs/heads/main/All_Config.txt
 https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/trojan_iran.txt
-https://raw.githubusercontent.com/Kolandone/v2raycollector/main/hysteria.txt
-https://raw.githubusercontent.com/Kolandone/v2raycollector/main/ss.txt
-https://raw.githubusercontent.com/Kolandone/v2raycollector/main/vless.txt
 https://raw.githubusercontent.com/Kolandone/v2raycollector/main/vmess.txt
 https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/main/sublinks/b64trojan.txt
 https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/main/sublinks/ss.txt
